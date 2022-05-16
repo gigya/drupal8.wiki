@@ -347,6 +347,7 @@ For a list of interface languages supported by Gigya, see [Language Support](htt
 
 The Gigya Connector offers the following hook (see general note on hooks above) to customize the language settings further:
 
+| To customize: | Do: |
 | ---- | ---- |
 | **Function Header** | <code>function hook_gigya_lang_alter(&$lang)</code> |	
 | **Parameters** | **$lang**: Check the value of this parameter to see what language was selected by the Connector's logic based on all the settings. Assign another value to override the settings. |
