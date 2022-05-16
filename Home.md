@@ -351,9 +351,9 @@ The Gigya Connector offers the following hook (see general note on hooks above) 
 | ---- | ---- |
 | **Function Header** | <code>function hook_gigya_lang_alter(&$lang)</code> |	
 | **Parameters** | **$lang**: Check the value of this parameter to see what language was selected by the Connector's logic based on all the settings. Assign another value to override the settings. |
-| **Example** | The following code will cause all Gigya interface elements to use French, overriding all other language settings:
-<code>function myimplementation_gigya_lang_alter(&$lang) {
-$lang = "fr";
+| **Example** | The following code will cause all Gigya interface elements to use French, overriding all other language settings: <br />
+<code>function myimplementation_gigya_lang_alter(&$lang) { <br />
+$lang = "fr"; <br />
 }</code> |
 
 Field Mapping
