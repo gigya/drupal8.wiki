@@ -404,28 +404,33 @@ To map any additional user field from Gigya:
 > 
 > **Name** is a required field in Drupal.
 
-How to Use Hooks for Advanced Field Mapping
-The GConnector offers the following hook (see general note on hooks above) to enable you to create more complex field mapping:
+## How to Use Hooks for Advanced Field Mapping
 
-Function Header	
-function hook_gigya_raas_map_data_alter(array &$gigya_data, User &$drupal_user, array &$field_map)
-Parameters	
-$gigya_data: An array of user data fields in Gigya. Use $gigya_data['fieldname'] to get the value of a specific field in Gigya.
-$field_map: An array of user data fields in Drupal. To set these fields, assign values to $field_map['fieldname'].
-$drupal_user: An object representing the Drupal user (see user in the Drupal API). You can also assign values to fields in this object.
-Example	
-Say you have a custom 'gender' field in Drupal that is Boolean and contains 'true' for male users and 'false' for female users. You want to map the Gigya gender field to it, but the Gigya field contains 'm' for male, 'f' for female, or 'u' for unspecified. You can use the following code in the hook to map the values correctly:
+The GConnector offers the following hook (see *general note on hooks* above) to enable you to create more complex field mapping:
 
-function myimplementation_gigya_raas_map_data_alter(array &$gigya_data, User &$drupal_user, array &$field_map) {
-    if ($gigya_data['profile.gender']=='m') {
+| To customize: | Do: |
+| ---- | ---- |
+| **Function Header** | <code>function hook_gigya_raas_map_data_alter(array &$gigya_data, User &$drupal_user, array &$field_map)</code> |	
+| **Parameters** | **$gigya_data**: An array of user data fields in Gigya. Use $gigya_data['fieldname'] to get the value of a specific field in Gigya.<br />
+**$field_map**: An array of user data fields in Drupal. To set these fields, assign values to $field_map['fieldname'].<br />
+**$drupal_user**: An object representing the Drupal user (see user in the Drupal API). You can also assign values to fields in this object. |
+
+ **Example** 
+
+Say you have a custom 'gender' field in Drupal that is Boolean and contains 'true' for male users and 'false' for female users. You want to map the Gigya gender field to it, but the Gigya field contains 'm' for male, 'f' for female, or 'u' for unspecified. You can use the following code in the hook to map the values correctly: 
+
+        function myimplementation_gigya_raas_map_data_alter(array &$gigya_data, User &$drupal_user, array &$field_map) {
+        if ($gigya_data['profile.gender']=='m') {
         $field_map['gender'] = true;
-    } elseif ($gigya_data['profile.gender']=='f') {
+        } elseif ($gigya_data['profile.gender']=='f') {
         $field_map['gender'] = false;
-    }
-}
+        }
+        }
 
-Advanced Screen-Set Customization
-How to Use Hooks to Customize the Login and Registration Screen-Set Parameters
+## Advanced Screen-Set Customization
+
+## How to Use Hooks to Customize the Login and Registration Screen-Set Parameters
+
 The GConnector offers the following hook (see general note on hooks above) to configure advanced settings for the Login and Registration Screen-Sets.
 
 Function Header	
