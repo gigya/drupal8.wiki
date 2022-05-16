@@ -336,7 +336,7 @@ To change language settings, change the following lines in the **gigya.global** 
 
 You may change these parameters as follows:
 
-| Required?| Parameter Name |	Type| Options |
+| Required?| Parameter Name |	Type | Options |
 | ---- | ---- | ---- | ---- | 
 | <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png">| language |	string 	| Set to a **language code** such as 'en' or 'es-mx' to choose a language for all Gigya elements. <br /> Set to **'Auto' (default)** to use the language that has been set in Drupal for the specific page. |
 | <img src="https://dev.gigyademo.com/images/github/Magento1/unselected%20circle.png"> | languageFallback	| string |	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used if the language set in Drupal for the specific page is not a language offered by Gigya.
@@ -347,6 +347,7 @@ For a list of interface languages supported by Gigya, see [Language Support](htt
 
 The Gigya Connector offers the following hook (see general note on hooks above) to customize the language settings further:
 
+| ---- | ---- |
 | **Function Header** | <code>function hook_gigya_lang_alter(&$lang)</code> |	
 | **Parameters** | **$lang**: Check the value of this parameter to see what language was selected by the Connector's logic based on all the settings. Assign another value to override the settings. |
 | **Example** | The following code will cause all Gigya interface elements to use French, overriding all other language settings:<br />
