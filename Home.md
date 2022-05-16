@@ -126,11 +126,11 @@ In this step, you will edit the **gigya.global** YAML configuration file to ente
 
 2. In the **Gigya** section, select **Gigya Core Module** to expand the options, and select **Configure**.
     The settings page is displayed:
-    > <img src="https://dev.gigyademo.com/images/github/The settings page is displayed..png">
+    > <img src="https://dev.gigyademo.com/images/github/Magento2/The settings page is displayed..png">
 
 3. Enter the following details:
     a. The **Gigya API Key** for your site, as it is displayed in the Gigya admin console in the Dashboard screen (see screenshot):
-    > <img src="https://dev.gigyademo.com/images/github/The Gigya API Key for your site.jpg">
+    > <img src="https://dev.gigyademo.com/images/github/Magento2/The Gigya API Key for your site.jpg">
 
     b. **Gigya Application Key**: A Gigya Application Key is a key that you create specifically for your Drupal implementation.
   
@@ -146,10 +146,11 @@ In this step, you will edit the **gigya.global** YAML configuration file to ente
 
 The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets through blocks.
 
-In the Drupal Admin, go to Structure > Block Layout.
-Choose the desired region in the page in which you want the Gigya interface element to be displayed, and select the Place Block button next to that region.
-In the Place Block window, type "gigya" to filter the blocks.
+1. In the Drupal Admin, go to **Structure > Block Layout**.
 
+2. Choose the desired region in the page in which you want the Gigya interface element to be displayed, and select the **Place Block** button next to that region.
+    In the Place Block window, type "gigya" to filter the blocks.
+    > <img src="https://dev.gigyademo.com/images/github/Magento2/In the Place Block window, type.jpg">
 
 
 Choose the desired Gigya block and select the Place Block button next to it.
