@@ -22,13 +22,14 @@ This version of the Gigya Connector is compatible with:
 
 To install the GConnector for Drupal 8, complete the following steps:
 
-## **1.Set Up Your Gigya Account for RaaS**
+## **1. Set Up Your Gigya Account for RaaS**
 
 See [Setting Up Your Gigya Account for RaaS].
 
 ## **2. Download Gigya Connector**
 
 > **Note:**
+
 > **Download the GConnector for Drupal 8 from here: [Gigya Developer Downloads](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fdrupal8%2Freleases). Click on the latest version for Drupal 8, and retrieve it from GitHub.**
 >
 > **If you are upgrading from a previous version (2.7 or below), [read this important information](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4151354c70b21014bbc5a10ce4041860.html?).**
@@ -83,54 +84,66 @@ In **/gigya/cli/**, run the following command:
 
 This command returns an encryption key. Save the key to a file in the server that contains only this key, and name the file **a.key**.
 
-**Note:**
-**- For security reasons, the a.key file should not be located in the public (www) directory.**
-**- Supported encryption is AES 256.**
-**- If you change settings that are related to the encryption key, such as the folder path, or re-generate the key, you may need to re-enter your application key and secret in the configuration settings.**
+> **Note:**
+>
+> **- For security reasons, the a.key file should not be located in the public (www) directory.**
+> **- Supported encryption is AES 256.**
+> **- If you change settings that are related to the encryption key, such as the folder path, or re-generate the key, you may need to re-enter your application key and secret in the configuration settings.**
 
 ## **5. Enable the GConnector**
 
 Enable the GConnector using the UI or by running
 
-drush en gigya gigya_raas
-Note
-The Connector cannot be disabled but you can uninstall it using drush pm-uninstall gigya
+        drush en gigya gigya_raas
 
-6. Configure Encryption Key Path
-In this step you will edit the gigya.global YAML configuration file to enter the path to the encryption key. As in any change to the YAML file, you will have to export the file, make the change, and then import it back into Drupal.
+> **Note:**
+>
+> **The Connector cannot be disabled, but you can uninstall it using **drush pm-uninstall gigya**.**
 
-Export the configuration file:
-In the Administration console, go to Configuration > Development > Configuration Synchronization > Export > Single Item.
-In the Configuration Name drop-down list, select gigya.global.
-In the text box that displays the contents of gigya.global, set the keyPath parameter to a path to a file that contains an encryption key, e.g. '/a.key'.
-Copy the new configuration.
-To import the new configuration back into Drupal:
-Go to Configuration > Development > Configuration Synchronization > Import > Single Item.
-In the Configuration Type drop-down list, select Simple Configuration.
-In the Configuration Name box, enter 'gigya.global'.
-Paste the configuration you copied.
-Select the Import button.
-Note
-If the file set in keyPath exists and is readable, it will be used for encryption. Otherwise, the Connector will produce an error message.
+## **6. Configure Encryption Key Path**
 
-7. Enter Gigya Credentials
-In the Drupal Admin console, go to Extend.
-In the Gigya section, select Gigya Core Module to expand the options, and select Configure.
-The settings page is displayed.
+In this step, you will edit the **gigya.global** YAML configuration file to enter the path to the encryption key. As in any change to the YAML file, you will have to export the file, make the change, and then import it back into Drupal.
 
+1. Export the configuration file:
+    1. In the Administration console, go to **Configuration > Development > Configuration Synchronization > Export > Single Item**.
+    2. In the **Configuration Name** dropdown list, select **gigya.global**.
+2. In the textbox that displays the contents of gigya.global, set the **keyPath** parameter to a path to a file that contains an encryption key, e.g. '/a.key'.
+3. Copy the new configuration.
+4. To import the new configuration back into Drupal:
+    1. Go to **Configuration > Development > Configuration Synchronization > Import > Single Item**.
+    2. In the **Configuration Type** dropdown list, select **Simple Configuration**.
+    3. In the **Configuration Name** box, enter 'gigya.global'.
+    4. Paste the configuration you copied.
+    5. Select the **Import** button.
 
+> **Note:**
+>
+> **If the file set in **keyPath** exists and is readable, it will be used for encryption. Otherwise, the Connector will produce an error message.**
 
-Enter the following details:
-The Gigya API Key for your site, as it is displayed in the Gigya admin console in the Dashboard screen (see screenshot)
+## **7. Enter Gigya Credentials**
 
+1. In the Drupal Admin console, go to **Extend.**
 
+2. In the **Gigya** section, select **Gigya Core Module** to expand the options, and select **Configure**.
+    The settings page is displayed:
+    > <img src="https://dev.gigyademo.com/images/github/The settings page is displayed..png">
 
-Gigya Application Key : A Gigya Application Key is a key that you create specifically for your Drupal implementation.
-Gigya Authentication Mode: The method to which the GConnector will validate and sign all requests. This can be set to use either the secret assigned to the application/user key, or the Private RSA Async key. For additional information, see Signing Requests to SAP Customer Data Cloud.
-Gigya Application Secret: The Gigya Application Secret or Private RSA Async Key, depending upon which you defined in the previous option. Using this set of credentials helps to protect your Gigya data. See instructions for creating an Application Key and Application Secret.
-The Gigya Data Center with which your site is associated. See Finding Your Data Center for instructions. Note: If your Data Center is not US, EU, or AU, select Other and enter the Data Center's URL, e.g. "ru1.gigya.comInformation published on non-SAP site".
-Select the Save Configuration button.
-8. Implement RaaS Screen-Sets
+3. Enter the following details:
+    a. The **Gigya API Key** for your site, as it is displayed in the Gigya admin console in the Dashboard screen (see screenshot):
+    > <img src="https://dev.gigyademo.com/images/github/The Gigya API Key for your site.jpg">
+
+    b. **Gigya Application Key**: A Gigya Application Key is a key that you create specifically for your Drupal implementation.
+  
+    c. **Gigya Authentication Mode**: The method to which the GConnector will validate and sign all requests. This can be set to use either the secret assigned to the application/user key, or the Private RSA Async key. For additional information, see [Signing Requests to SAP Customer Data Cloud](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171989070b21014bbc5a10ce4041860.html?).
+
+    d. **Gigya Application Secret**: The Gigya Application Secret or Private RSA Async Key, depending upon which you defined in the previous option. Using this set of credentials helps to protect your Gigya data. See [instructions for creating an Application Key and Application Secret](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414d94b670b21014bbc5a10ce4041860.html?).
+
+    e. The Gigya **Data Center** with which your site is associated. For instructions, see [Finding Your Data Center](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41573b6370b21014bbc5a10ce4041860.html?). **Note:** If your Data Center is not US, EU, or AU, select 'Other' and enter the Data Center's URL, e.g. "ru1.gigya.comInformation published on non-SAP site".
+
+4. Select the *Save Configuration* button.
+
+## **8. Implement RaaS Screen-Sets**
+
 The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets through blocks.
 
 In the Drupal Admin, go to Structure > Block Layout.
