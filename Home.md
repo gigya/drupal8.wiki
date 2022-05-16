@@ -284,10 +284,10 @@ See the table below for the list of available hooks. They are all included in th
 
 | | Parameters in gigya.global YAML |	Hooks |
 | ---- | ---- | ---- | 
-| Language | language languageFallback | See Hook for Advanced Language Settings |
-| Field Mapping | fieldMapping | See Hook for Advanced Field Mapping |
-| Screen-Sets |	- | See Hooks to Customize the Login and Registration Screen-Sets, Hook to Customize the Edit Profile Screen-Set, Hook for user Login Redirection, Hook for user Logout Redirection |
-| Other Customization Options |	enableRaaS globalParameters | See Hooks for Advanced Global Parameters Configuration |
+| Language | <code>language <br /> languageFallback</code>| See *Hook for Advanced Language Settings* |
+| Field Mapping | <code>fieldMapping </code>| See *Hook for Advanced Field Mapping* |
+| Screen-Sets |	<code>-</code> | See *Hooks to Customize the Login and Registration Screen-Sets, Hook to Customize the Edit Profile Screen-Set, Hook for user Login Redirection, Hook for user Logout Redirection* |
+| Other Customization Options |	<code>enableRaaS <br /> globalParameters</code> | See *Hooks for Advanced Global Parameters Configuration* |
 
 ## User Session Management and Session Expiration
 
