@@ -126,11 +126,11 @@ In this step, you will edit the **gigya.global** YAML configuration file to ente
 
 2. In the **Gigya** section, select **Gigya Core Module** to expand the options, and select **Configure**.
     The settings page is displayed:
-    > <img src="https://dev.gigyademo.com/images/github/Magento2/The settings page is displayed..png">
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/The%20settings%20page%20is%20displayed..png">
 
 3. Enter the following details:
     a. The **Gigya API Key** for your site, as it is displayed in the Gigya admin console in the Dashboard screen (see screenshot):
-    > <img src="https://dev.gigyademo.com/images/github/Magento2/The Gigya API Key for your site.jpg">
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/The%20Gigya%20API%20Key%20for%20your%20site.jpg">
 
     b. **Gigya Application Key**: A Gigya Application Key is a key that you create specifically for your Drupal implementation.
   
@@ -149,52 +149,62 @@ The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets throu
 1. In the Drupal Admin, go to **Structure > Block Layout**.
 
 2. Choose the desired region in the page in which you want the Gigya interface element to be displayed, and select the **Place Block** button next to that region.
-    In the Place Block window, type "gigya" to filter the blocks.
-    > <img src="https://dev.gigyademo.com/images/github/Magento2/In the Place Block window, type.jpg">
+    
+3. In the Place Block window, type "gigya" to filter the blocks.
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
 
+4. Choose the desired Gigya block and select the **Place Block** button next to it.
 
-Choose the desired Gigya block and select the Place Block button next to it.
-Note
-The "Gigya RaaS links" block will add Gigya screens as a pop-up window. Any of the other options, e.g. "Gigya RaaS Login", embeds the relevant Gigya screen into the page.
+> **Note:**
+> 
+> **The "Gigya RaaS links" block will add Gigya screens as a pop-up window. Any of the other options, e.g. "Gigya RaaS Login", embeds the relevant Gigya screen into the page.**
 
-Edit the block settings if needed and select Save Block.
+5. Edit the block settings if needed, and select **Save Block**.
+
 The available blocks are:
 
-Gigya RaaS Links: This block displays Gigya RaaS links that can be clicked by the site user to open any of the RaaS screen-sets in a pop-up window.
-When the site user is not logged in, the block displays Login and Registration links. Clicking a link opens the Login or Registration screen-set, respectively, in a pop-up window.
+a. **Gigya RaaS Links**: This block displays Gigya RaaS links that can be clicked by the site user to open any of the RaaS screen-sets in a pop-up window.
+    When the site user is not logged in, the block displays **Login** and **Registration** links. Clicking a link opens the **Login** or **Registration** screen-set, respectively, in a pop-up window.
 
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/%5bgigya-raas-login%5d.png">
 
-When the site user is logged in, the block displays a Profile link. Clicking this link pops up the Edit Profile screen-set.
+    When the site user is logged in, the block displays a Profile link. Clicking this link pops up the Edit Profile screen-set.
 
-
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/%5bgigya-raas-profile%5d.png">
 
 The following screenshot shows the Registration screen-set opening in a pop-up window:
 
+<img src="https://dev.gigyademo.com/images/github/Drupal/The%20following%20screenshot%20shows.jpg">
 
+2. **Gigya RaaS Login**: Embeds the Login screen-set in the page.
 
-Gigya RaaS Login: Embeds the Login screen-set in the page.
+    <img src="https://dev.gigyademo.com/images/github/Drupal/Gigya%20RaaS%20Login.jpg">
 
+3. **Gigya RaaS Register**: Embeds the Registration screen-set in the page.
 
+    <img src="https://dev.gigyademo.com/images/github/Drupal/Gigya%20RaaS%20Register.jpg">
 
-Gigya RaaS Register: Embeds the Registration screen-set in the page.
+4. **Gigya RaaS Profile**: Embeds the Edit Profile screen-set in the page.
 
+    <img src="https://dev.gigyademo.com/images/github/Drupal/Gigya%20RaaS%20Profile.jpg">
 
+# Managing Roles and Permissions
 
-Gigya RaaS Profile: Embeds the Edit Profile screen-set in the page.
-
-
-
-Managing Roles and Permissions
 Gigya RaaS does not manage user roles (such as Administrator) or permissions. These are still managed by Drupal.
 
 To manage roles and permissions, you should:
 
-Log in via native Drupal login at https://www.example.com/user.
-In the Drupal admin console, go to People > Roles or People > Permissions.
-Note
-When logging in via https://www.example.com/user, the login is not synchronized with RaaS. From Gigya's perspective, the admin user is not logged into the site.
-If an admin adds/removes/edits a user via the Drupal admin console, these changes are not synchronized with Gigya.
-Gigya Connector Permissions
+- Log in via native Drupal login at https://www.example.com/user.
+
+- In the Drupal admin console, go to **People > Roles or People > Permissions**.
+
+> **Note:**
+>
+> - **When logging in via *https://www.example.com/user*, the login is not synchronized with RaaS. From Gigya's perspective, the admin user is not logged into the site.**
+> - **If an admin adds/removes/edits a user via the Drupal admin console, these changes **are not synchronized with Gigya**.
+
+## Gigya Connector Permissions
+
 By default, users of the Connector who hold the Administrator role in the Drupal system are granted the following Gigya permissions:
 
 Permission	Description
