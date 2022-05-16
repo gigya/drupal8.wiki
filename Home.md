@@ -338,9 +338,8 @@ You may change these parameters as follows:
 
 | Required?| Parameter Name |	Type| Options |
 | ---- | ---- | ---- | ---- | 
-| | language |	string 	| Set to a **language code** such as 'en' or 'es-mx' to choose a language for all Gigya elements. <br /> Set to **'Auto' (default)** to use the language that has been set in Drupal for the specific page.
-
-| | languageFallback	| string |	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used if the language set in Drupal for the specific page is not a language offered by Gigya.
+| <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png">| language |	string 	| Set to a **language code** such as 'en' or 'es-mx' to choose a language for all Gigya elements. <br /> Set to **'Auto' (default)** to use the language that has been set in Drupal for the specific page. |
+| <img src="https://dev.gigyademo.com/images/github/Magento1/unselected%20circle.png"> | languageFallback	| string |	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used if the language set in Drupal for the specific page is not a language offered by Gigya.
 
 For a list of interface languages supported by Gigya, see Language Support.
 
