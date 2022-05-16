@@ -351,43 +351,58 @@ The Gigya Connector offers the following hook (see general note on hooks above) 
 | ---- | ---- |
 | **Function Header** | <code>function hook_gigya_lang_alter(&$lang)</code> |	
 | **Parameters** | **$lang**: Check the value of this parameter to see what language was selected by the Connector's logic based on all the settings. Assign another value to override the settings. |
-| **Example** | The following code will cause all Gigya interface elements to use French, overriding all other language settings: <br />
-<code>function myimplementation_gigya_lang_alter(&$lang) { <br />
-$lang = "fr"; <br />
-}</code> |
 
-Field Mapping
+ **Example** 
+
+The following code will cause all Gigya interface elements to use French, overriding all other language settings: 
+
+        function myimplementation_gigya_lang_alter(&$lang) 
+        $lang = "fr"; 
+        }  
+
+##  Field Mapping
+
 By default, the following fields will be imported from Gigya into Drupal for every user who logs in through Gigya:
 
-Gigya User ID
-Email
-Name
-How to Add Fields
-To change the field mapping and add fields, edit the following line in the gigya.global settings file:
+- Gigya User ID
+- Email
+- Name
 
-fieldMapping: {uuid: 'UID', mail: 'profile.email', name: 'profile.firstName'}
+## How to Add Fields
+To change the field mapping and add fields, edit the following line in the **gigya.global** settings file:
+
+          fieldMapping: {uuid: 'UID', mail: 'profile.email', name: 'profile.firstName'}
+
 To map any additional user field from Gigya:
 
-Locate the Gigya user field you want to map.
-The Account object (see documentation) contains general fields such as the Gigya UID, time created, last login etc.
+1. Locate the Gigya user field you want to map.
 
-This object also contains:
-The Profile object (see documentation), which holds personal data such as name, gender, age, address and more.
-The Data object, which can be used to hold custom data about the user.
-For our purposes, you will refer to the field as 'fieldname' if it's in the Account object, 'profile.fieldname' if it's in the Profile object, and 'data.fieldname' if it's in the Data object.
+    - The **Account** object (see [documentation](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4169774870b21014bbc5a10ce4041860.html?)) contains general fields such as the Gigya UID, time created, last login etc.
 
-Find the appropriate field in Drupal or create a custom field if necessary.
-Add the mapping to gigya.global using the format <drupalfield>: 'gigyafield'. For example:
-fieldMapping: {uuid: 'UID', mail: 'profile.email', name: 'profile.firstName', lastname: 'profile.lastName'}
-Note
-This method works for simple field types such as numbers and strings.
+    This object also contains:
 
-To map array or object fields, such as Gigya's profile.phones, or to add any advanced mapping functionality, use the field mapping hook.
+    - The **Profile** object (see [documentation](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41693e9270b21014bbc5a10ce4041860.html?)), which holds personal data such as name, gender, age, address and more.
+    - The **Data** object, which can be used to hold custom data about the user.
 
-Mapping Boolean fields also requires a hook, in order to map the true/false values provided by Gigya into the 1/0 values used in Drupal.
+    For our purposes, you will refer to the field as 'fieldname' if it's in the Account object, 'profile.fieldname' if it's in the Profile object, and 'data.fieldname' if it's in the Data object.
 
-Note
-Name is a required field in Drupal.
+2. Find the appropriate field in Drupal or create a custom field if necessary.
+
+3. Add the mapping to gigya.global using the format <drupalfield>: 'gigyafield'. For example:
+
+        fieldMapping: {uuid: 'UID', mail: 'profile.email', name: 'profile.firstName', lastname: 'profile.lastName'}
+
+> **Note**
+>
+> This method works for simple field types such as **numbers** and **strings**.
+> 
+> To map **array** or **object** fields, such as Gigya's profile.phones, or to add any advanced mapping functionality, use the [field mapping hook](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4151354c70b21014bbc5a10ce4041860.html?).
+> 
+> Mapping **Boolean** fields also requires a hook, in order to map the true/false values provided by Gigya into the 1/0 values used in Drupal.
+
+> **Note**
+> 
+> **Name** is a required field in Drupal.
 
 How to Use Hooks for Advanced Field Mapping
 The GConnector offers the following hook (see general note on hooks above) to enable you to create more complex field mapping:
