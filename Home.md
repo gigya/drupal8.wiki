@@ -172,9 +172,9 @@ a. **Gigya RaaS Links**: This block displays Gigya RaaS links that can be clicke
 
     > <img src="https://dev.gigyademo.com/images/github/wordpress/%5bgigya-raas-profile%5d.png">
 
-The following screenshot shows the Registration screen-set opening in a pop-up window:
+    The following screenshot shows the Registration screen-set opening in a pop-up window:
 
-<img src="https://dev.gigyademo.com/images/github/Drupal/The%20following%20screenshot%20shows.jpg">
+    <img src="https://dev.gigyademo.com/images/github/Drupal/The%20following%20screenshot%20shows.jpg">
 
 2. **Gigya RaaS Login**: Embeds the Login screen-set in the page.
 
@@ -200,35 +200,40 @@ To manage roles and permissions, you should:
 
 > **Note:**
 >
-> - **When logging in via *https://www.example.com/user*, the login is not synchronized with RaaS. From Gigya's perspective, the admin user is not logged into the site.**
-> - **If an admin adds/removes/edits a user via the Drupal admin console, these changes **are not synchronized with Gigya**.
+> - When logging in via *https://www.example.com/user*, the login is not synchronized with RaaS. From Gigya's perspective, the admin user is not logged into the site.
+> - If an admin adds/removes/edits a user via the Drupal admin console, these changes **are not synchronized with Gigya**.
 
 ## Gigya Connector Permissions
 
-By default, users of the Connector who hold the Administrator role in the Drupal system are granted the following Gigya permissions:
+By default, users of the Connector who hold the **Administrator** role in the Drupal system are granted the following Gigya permissions:
 
-Permission	Description
-Gigya Major Admin	Ability to edit the Gigya Application Secret (see Entering Gigya Credentials in the installation guide). This permission enables you to restrict access to this sensitive field for added security.
-Bypass Registration-as-a-Service	Use Drupal's native login instead of Gigya RaaS login. Any Drupal admin user must have this permission assigned. Site admins also need this permissions in order to access the Drupal admin console (see Enabling Native Drupal Login for Privileged Users).
+| Permission | Description |
+| ---- | ---- | 
+| **Gigya Major Admin** | Ability to edit the Gigya Application Secret (see [Entering Gigya Credentials](https://www.drupal.org/docs/updating-drupal/updating-drupal-core-via-composer) in the installation guide). This permission enables you to restrict access to this sensitive field for added security. |
+| **Bypass Registration-as-a-Service**  |	Use **Drupal's native login** instead of Gigya RaaS login. Any Drupal admin user must have this permission assigned. Site admins also need this permissions in order to access the Drupal admin console (see**Enabling Native Drupal Login for Privileged Users** below).|
+
 Other users do not receive any of these Gigya permissions by default.
 
-You may choose to create a role such as Gigya Editor, configure it with some or all of the Gigya permissions listed above, and assign the role to certain users.
+You may choose to create a role such as **Gigya Editor**, configure it with some or all of the Gigya permissions listed above, and assign the role to certain users.
 
-Tip
-Enabling Native Drupal Login for Privileged Users
+> **Tip**
+> 
+> **Enabling Native Drupal Login for Privileged Users**
+> 
+> Immediately after you enable Gigya RaaS, only the main site admin will be able log in through the native Drupal login (https://www.example.com/user).
+>
+> To enable any other user to log in via native Drupal login, that user has to be granted a special permission. In addition, if that user has registered through RaaS, they have to be given a Drupal password.
+> 
+> The process is as follows:
+> 
+> 1. The user registers to the site through RaaS.
+> 2. The admin goes to **People > Permissions** and enables the **Bypass Registration-as-a-Service** permission for a desired role group, e.g. for Administrators.
+> 3. The admin goes to **People**, finds the new user and grants them the Administrator role (or any role that has the **Bypass Registration-as-a-Service** permission).
+> 4. The admin also enters a password for the user.
+> 5. The user can then go to https://www.example.com/user, and log in with the username and password that have been set by the admin.
 
-Immediately after you enable Gigya RaaS, only the main site admin will be able log in through the native Drupal login (https://www.example.com/user).
+# Customization
 
-To enable any other user to log in via native Drupal login, that user has to be granted a special permission. In addition, if that user has registered through RaaS, they have to be given a Drupal password.
-
-The process is as follows:
-
-The user registers to the site through RaaS.
-The admin goes to People > Permissions and enables the Bypass Registation-as-a-Service permission for a desired role group, e.g. for Administrators.
-The admin goes to People, finds the new user and grants them the Administrator role (or any role that has the Bypass Registration-as-a-Service permission).
-The admin also enters a password for the user.
-The user can then go to https://www.example.com/user and log in with the username and password that have been set by the admin.
-Customization
 Customization Options
 There are two main ways to customize the GConnector:
 
