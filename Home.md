@@ -282,7 +282,7 @@ See the table below for the list of available hooks. They are all included in th
 
 ## Summary of Customization Options
 
-| | Parameters in gigya.global YAML |	Hooks |
+| Option | Parameters in gigya.global YAML |	Hooks |
 | ---- | ---- | ---- | 
 | Language | <code>language <br /> languageFallback</code>| See *Hook for Advanced Language Settings* |
 | Field Mapping | <code>fieldMapping </code>| See *Hook for Advanced Field Mapping* |
@@ -304,38 +304,44 @@ Before configuring session management, you should read about [Managing Session E
 >
 > To enable single-logout for a site group, see [GConnector Single Logout In SSO Groups](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157e8c970b21014bbc5a10ce4041860.html?).
 
-
+> <img src="https://dev.gigyademo.com/images/github/Drupal/To%20enable%20single-logout%20for%20a%20site%20group.png">
 
 Select between a fixed session (lasts as long as the specified session duration) and a dynamic session (lasts as long as the specified duration, but is extended with each server-side call).
 
-Choose between Gigya fixed session or Gigya dynamic session. For a multi-site setting, we recommend a dynamic session expiration.
-Under Session duration, do one of the following:
-Specify the length of the fixed or dynamic session. This must not be less than 61 seconds.
-Enter "0" if you want to the session to end when the browser closes (session is neither fixed nor dynamic).
-Enter "-2" if you want the session to last forever (session is neither fixed nor dynamic).
-In Drupal's default.settings.php file, define for the session cookie lifetime, a value that corresponds to the one you entered under Session duration: the same session duration (in seconds), or 0 for a session that ends when the browser closes. If you want to the session to be valid "forever" (-2 in Gigya's setting), enter the highest valid duration. For example:
-ini_set( 'session.cookie_lifetime' , 2000000);
+1. Choose between **Gigya fixed session** or **Gigya dynamic session**. For a multi-site setting, we recommend a dynamic session expiration.
+    a. Under **Session duration**, do one of the following:
+    - Specify the length of the fixed or dynamic session. This **must not** be less than 61 seconds.
+    - Enter "0" if you want to the session to end when the browser closes (session is neither fixed nor dynamic).
+    - Enter "-2" if you want the session to last forever (session is neither fixed nor dynamic).
+
+2. In **Drupal's default.settings.php** file, define for the session cookie lifetime, a value that corresponds to the one you entered under **Session duration**: the same session duration (in seconds), or 0 for a session that ends when the browser closes. If you want to the session to be valid "forever" (-2 in Gigya's setting), enter the highest valid duration. 
+    
+     For example:
+
+        ini_set( 'session.cookie_lifetime' , 2000000);
+
 If you are using the Remember Me field of a screen-set and the rememberSessionExpiration property of your site's Policies, this value is synced to the Drupal session.
 
 When defining the session length inside Drupal, it needs to be equal to or longer than the session length you configured inside the GConnector.
 
-Language Settings
+## Language Settings
+
 By default, the Gigya elements in every page will be displayed in the language that has been set for the specific page in Drupal. If the page's language in Drupal is not one of the languages offered by Gigya, the Gigya elements will be displayed in English.
 
-How to Change Language Settings
-To change language settings, change the following lines in the gigya.global settings file:
+## How to Change Language Settings
+To change language settings, change the following lines in the **gigya.global** settings file:
 
-language: 'Auto'
-languageFallback: 'en'
+        language: 'Auto'
+        languageFallback: 'en'
+
 You may change these parameters as follows:
 
-Required?	Parameter Name	Type	Options
-	language	string	
-Set to a language code such as 'en' or 'es-mx' to choose a language for all Gigya elements.
+| Required?| Parameter Name |	Type| Options |
+| ---- | ---- | ---- | ---- | 
+| | language |	string 	| Set to a **language code** such as 'en' or 'es-mx' to choose a language for all Gigya elements. <br /> Set to **'Auto' (default)** to use the language that has been set in Drupal for the specific page.
 
-Set to 'Auto' (default) to use the language that has been set in Drupal for the specific page.
+| | languageFallback	| string |	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used if the language set in Drupal for the specific page is not a language offered by Gigya.
 
-	languageFallback	string	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used if the language set in Drupal for the specific page is not a language offered by Gigya.
 For a list of interface languages supported by Gigya, see Language Support.
 
 How to Use Hooks for Advanced Language Settings
