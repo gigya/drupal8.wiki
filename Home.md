@@ -262,38 +262,42 @@ To edit **gigya.global**:
 
 4. Copy the configuration from your YAML editor and paste it into the text box, and select **Import**.
 
-(II) Implementing Hooks
-The GConnector also offers a set of hook functions to enable more advanced customization. With hooks, you can dynamically change variable values and/or override the GConnector's functionality.
+## (II) Implementing Hooks
+
+The GConnector also offers a set of **hook functions** to enable more advanced customization. With hooks, you can dynamically change variable values and/or override the GConnector's functionality.
 
 Every Gigya API call that is invoked by the GConnector passes through the hooks before being sent to Gigya's servers. To interact with or extend the Gigya module, simply implement corresponding hooks in your own module code. For each hook, the prefix 'hook' in the name of the function is a placeholder for the name of your module. For example, if you want to implement "hook_gigya_raas_map_data_alter" (see details of this hook) to customize field mapping, and your module is called "mymodule", create a function called "mymodule_gigya_raas_map_data_alter".
 
-For more information on hooks, see the Drupal hooks documentationInformation published on non-SAP site.
+For more information on hooks, see the [Drupal hooks documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fnode%2F292).
 
-See the table below for the list of available hooks. They are all included in the file gigya.api.php in the root directory of the Connector.
+See the table below for the list of available hooks. They are all included in the file **gigya.api.php** in the root directory of the Connector.
 
-Example
-Sample module: For an example of how to implement these hooks in your own code, download our sample "Gigya Client" moduleInformation published on non-SAP site. This is a module for Drupal that builds on the GConnector by implementing some of the hooks. Review the code and use the module as a reference for your own hook implementations.
+> **Example**
+> 
+> **Sample module**: For an example of how to implement these hooks in your own code, download our sample "Gigya Client" moduleInformation published on non-SAP site. This is a module for Drupal that builds on the GConnector by implementing some of the hooks. Review the code and use the module as a reference for your own hook implementations.
 
-Note
-When you implement hook functions, they override any settings configured anywhere else in the Connector.
+> **Note**
+>
+> When you implement hook functions, they override any settings configured anywhere else in the Connector.
 
-Summary of Customization Options
- 	Parameters in gigya.global YAML	Hooks
-Language	
-language
- languageFallback
-See Hook for Advanced Language Settings
-Field Mapping	
-fieldMapping
-See Hook for Advanced Field Mapping
-Screen-Sets	
--
-See Hooks to Customize the Login and Registration Screen-Sets, Hook to Customize the Edit Profile Screen-Set, Hook for user Login Redirection, Hook for user Logout Redirection
-Other Customization Options	
-enableRaaS
- globalParameters
-See Hooks for Advanced Global Parameters Configuration
-User Session Management and Session Expiration
+## Summary of Customization Options
+
+| | Parameters in gigya.global YAML |	Hooks |
+| ---- | ---- | ---- | 
+| Language | language
+ languageFallback |
+See Hook for Advanced Language Settings |
+Field Mapping |	
+fieldMapping |
+See Hook for Advanced Field Mapping |
+Screen-Sets |	
+See Hooks to Customize the Login and Registration Screen-Sets, Hook to Customize the Edit Profile Screen-Set, Hook for user Login Redirection, Hook for user Logout Redirection |
+Other Customization Options |	
+enableRaaS
+ globalParameters |
+See Hooks for Advanced Global Parameters Configuration |
+
+## User Session Management and Session Expiration
 When using the GConnector, Gigya leads the user's session, and syncs it with the Drupal one:
 
 When a user logs into Gigya in your site, they are also logged into Drupal.
