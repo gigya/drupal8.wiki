@@ -4,8 +4,9 @@ The [GConnector](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe1134
 
 [Customer Identity](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?) (RaaS) is Gigya's end-to-end identity management system that offers cloud-based user registration as well as social login, allowing sites to maintain a unified user database for both social and traditional site authentication.
 
-**Note:**
-**Registration-as-a-Service is a premium service that requires separate activation. If it is not part of your Gigya site package, please contact your Gigya account manager or contact us by filling in a [support form](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSupport.aspx).**
+> **Note:**
+>
+>**Registration-as-a-Service is a premium service that requires separate activation. If it is not part of your Gigya site package, please contact your Gigya account manager or contact us by filling in a [support form](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSupport.aspx).**
 
 # Versions and Compatibility
 
@@ -14,7 +15,7 @@ This version of the Gigya Connector is compatible with:
 **- Drupal versions 8.0 – 8.9.2; 9.0.1, 9.0.2, 9.0.5**
 **- PHP versions 7.0 – 8.0.3**
 
-**Note: For the Drupal 7 GConnector, see [Drupal 7].**
+> **Note: For the Drupal 7 GConnector, see [Drupal 7].**
 
 # Installation and Basic Implementation
 
@@ -26,10 +27,10 @@ See [Setting Up Your Gigya Account for RaaS].
 
 ## **2. Download Gigya Connector**
 
-**Note:**
-**Download the GConnector for Drupal 8 from here: [Gigya Developer Downloads](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fdrupal8%2Freleases). Click on the latest version for Drupal 8, and retrieve it from GitHub.**
-
-**If you are upgrading from a previous version (2.7 or below), [read this important information](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4151354c70b21014bbc5a10ce4041860.html?).**
+> **Note:**
+> **Download the GConnector for Drupal 8 from here: [Gigya Developer Downloads](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fdrupal8%2Freleases). Click on the latest version for Drupal 8, and retrieve it from GitHub.**
+>
+> **If you are upgrading from a previous version (2.7 or below), [read this important information](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4151354c70b21014bbc5a10ce4041860.html?).**
 
 Place the Gigya Connector in the modules directory in your Drupal site.
 
@@ -50,6 +51,7 @@ Place the Gigya Connector in the modules directory in your Drupal site.
         composer require gigya/php-sdk
 
 > **Note:**
+>
 > **If you are using the user deletion module, the AWS SDK also should be installed. This can be done via Composer from your Drupal installation directory:**
 >
 >        composer require aws/aws-sdk-php
@@ -58,9 +60,9 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 >
 >        composer require aws/aws-sdk-php: 2.x
 
-**Tip:**
-
-**For more information, see [Drupal documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fdocs%2Fupdating-drupal%2Fupdating-drupal-core-via-composer).**
+> **Tip:**
+>
+> **For more information, see [Drupal documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fdocs%2Fupdating-drupal%2Fupdating-drupal-core-via-composer).**
 
 ## **4. Create Encryption Key**
 
