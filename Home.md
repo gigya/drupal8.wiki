@@ -40,6 +40,7 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 1.         composer update
 2.         composer config repositories.gigyadrupal git https://github.com/gigya/drupal8.git
 3. Install Gigya with dependencies:
+
         composer require gigya/drupal
 
 **Option 2: Manual Install**
@@ -48,14 +49,14 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 2. Return to your Drupal installation directory and install Gigya PHP SDK via Composer:
         composer require gigya/php-sdk
 
-**Note:**
-**If you are using the user deletion module, the AWS SDK also should be installed. This can be done via Composer from your Drupal installation directory:**
-
-        composer require aws/aws-sdk-php
-
-**For versions prior to 9.x-1.1.0:**
-
-        composer require aws/aws-sdk-php: 2.x
+> **Note:**
+> **If you are using the user deletion module, the AWS SDK also should be installed. This can be done via Composer from your Drupal installation directory:**
+>
+>        composer require aws/aws-sdk-php
+>
+> **For versions prior to 9.x-1.1.0:**
+>
+>        composer require aws/aws-sdk-php: 2.x
 
 **Tip:**
 
