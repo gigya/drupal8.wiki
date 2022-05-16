@@ -234,29 +234,34 @@ You may choose to create a role such as **Gigya Editor**, configure it with some
 
 # Customization
 
-Customization Options
+## Customization Options
 There are two main ways to customize the GConnector:
 
 (I) Editing the gigya.global YAML Configuration File
-The Connector is installed with some default settings, contained in gigya.global.yml (view fileInformation published on non-SAP site).
+The Connector is installed with some default settings, contained in **gigya.global.yml** (]view file[)(https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdevelopers.gigya.com%2Fdisplay%2FGD%2FDrupal%23popup1).
 
-Sample Code
-gigya.global.yml - default settings
+>        **Sample Code**
+>       **gigya.global.yml - default settings**
+>
+>        gigya:
+>        language: 'Auto'
+>        languageFallback: 'en'
+>        keyPath: '/var/tmp/key.txt'
+>        gigyaDebugMode: false
+>       globalParameters: { enabledProviders: '*', sessionExpiration: 100 }
+>        enableRaaS: true
+>        fieldMapping: { uuid: 'UID', mail: 'profile.email', name: 'profile.firstName' }
 
-gigya:
-language: 'Auto'
-languageFallback: 'en'
-keyPath: '/var/tmp/key.txt'
-gigyaDebugMode: false
-globalParameters: { enabledProviders: '*', sessionExpiration: 100 }
-enableRaaS: true
-fieldMapping: { uuid: 'UID', mail: 'profile.email', name: 'profile.firstName' }
-To edit gigya.global:
+To edit **gigya.global**:
 
-In the Admin console, go to Configuration > Development > Configuration Synchronization > Export > Single Item > gigya.global.
-Copy the configuration from the text box and edit it in a YAML Editor.
-Go to Configuration > Development > Configuration Synchronization > Import > Single Item. In Configuration Type, select Simple Configuration. In Configuration Name, enter 'gigya.global'.
-Copy the configuration from your YAML editor and paste it into the text box, and select Import.
+1. In the Admin console, go to **Configuration > Development > Configuration Synchronization > Export > Single Item > gigya.global**.
+
+2. Copy the configuration from the text box and edit it in a YAML Editor.
+
+3. Go to **Configuration > Development > Configuration Synchronization > Import > Single Item. In Configuration Type**, select **Simple Configuration**. In **Configuration Name**, enter 'gigya.global'.
+
+4. Copy the configuration from your YAML editor and paste it into the text box, and select **Import**.
+
 (II) Implementing Hooks
 The GConnector also offers a set of hook functions to enable more advanced customization. With hooks, you can dynamically change variable values and/or override the GConnector's functionality.
 
