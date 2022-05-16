@@ -284,30 +284,25 @@ See the table below for the list of available hooks. They are all included in th
 
 | | Parameters in gigya.global YAML |	Hooks |
 | ---- | ---- | ---- | 
-| Language | language
- languageFallback |
-See Hook for Advanced Language Settings |
-Field Mapping |	
-fieldMapping |
-See Hook for Advanced Field Mapping |
-Screen-Sets |	
-See Hooks to Customize the Login and Registration Screen-Sets, Hook to Customize the Edit Profile Screen-Set, Hook for user Login Redirection, Hook for user Logout Redirection |
-Other Customization Options |	
-enableRaaS
- globalParameters |
-See Hooks for Advanced Global Parameters Configuration |
+| Language | language languageFallback | See Hook for Advanced Language Settings |
+| Field Mapping | fieldMapping | See Hook for Advanced Field Mapping |
+| Screen-Sets |	- | See Hooks to Customize the Login and Registration Screen-Sets, Hook to Customize the Edit Profile Screen-Set, Hook for user Login Redirection, Hook for user Logout Redirection |
+| Other Customization Options |	enableRaaS globalParameters | See Hooks for Advanced Global Parameters Configuration |
 
 ## User Session Management and Session Expiration
+
 When using the GConnector, Gigya leads the user's session, and syncs it with the Drupal one:
 
-When a user logs into Gigya in your site, they are also logged into Drupal.
-When a user logs out from Gigya, they are also logged out from Drupal through session revocation.
-Before configuring session management, you should read about Managing Session Expiration. To configure session expiration, in the Drupal admin space, go to Extend > Gigya RaaS > Configuration:
+- When a user logs into Gigya in your site, they are also logged into Drupal.
+- When a user logs out from Gigya, they are also logged out from Drupal through session revocation.
 
-Note
-Gigya recommends using dynamic sessions whenever inside an SSO group. For additional information, see Managing Session Expiration.
+Before configuring session management, you should read about [Managing Session Expiration](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4164ae5a70b21014bbc5a10ce4041860.html?). To configure session expiration, in the Drupal admin space, go to **Extend > Gigya RaaS > Configuration**:
 
-To enable single-logout for a site group, see GConnector Single Logout In SSO Groups.
+> **Note:**
+> 
+> Gigya recommends using dynamic sessions whenever inside an SSO group. For additional information, see [Managing Session Expiration](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4164ae5a70b21014bbc5a10ce4041860.html?).
+>
+> To enable single-logout for a site group, see [GConnector Single Logout In SSO Groups](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157e8c970b21014bbc5a10ce4041860.html?).
 
 
 
