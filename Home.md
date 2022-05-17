@@ -621,40 +621,38 @@ The logs are available in two modes:
 
 || Regular Mode | Debug Mode |
 | ---- | ---- |---- |
-| Errors in API calls to Gigya | Logged along with the native error message | Logged along with the native error message |	
-| Every call to Gigya API |  | Call ID + Gigya API method logged for every call|
+| Errors in API calls to Gigya | <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> Logged along with the native error message | <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> Logged along with the native error message |	
+| Every call to Gigya API |  | <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> Call ID + Gigya API method logged for every call|
 
- 		
- 
-  
+To turn on Debug mode, edit the **gigya.global** YAML file to set the parameter **gigyaDebugMode** to **true**. To return to regular mode, set the parameter back to **false**.
 
-	
+In addition you may use Gigya's various [Debugging Tools](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41505ffc70b21014bbc5a10ce4041860.html?).
 
+# Upgrading to GConnector Versions 2.8 and Above
 
-
-
-To turn on Debug mode, edit the gigya.global YAML file to set the parameter gigyaDebugMode to true. To return to regular mode, set the parameter back to false.
-
-In addition you may use Gigya's various Debugging Tools.
-
-Upgrading to GConnector Versions 2.8 and Above
 If you are upgrading from any version of GConnector 2.7 or below to 2.8 or higher, you must manually add 2 (two) columns to your Drupal 8 database. These columns are as follows:
 
-expiration (int(11))
-is_remember_me (int(11))
+- expiration (int(11))
+- is_remember_me (int(11))
+
 You can add these new columns in one of two ways, either automatically with a new installation or re-installation of the GConnector RaaS module or manually by running the following query:
 
-ALTER TABLE `sessions`
-ADD COLUMN `expiration` int(11) NOT NULL DEFAULT '0' COMMENT 'Gigya session expiration',
-ADD COLUMN `is_remember_me` int(11) NOT NULL DEFAULT '0' COMMENT 'Whether the Gigya session is a Remember Me session';
+        ALTER TABLE `sessions`
+        ADD COLUMN `expiration` int(11) NOT NULL DEFAULT '0' COMMENT 'Gigya session expiration',
+        ADD COLUMN `is_remember_me` int(11) NOT NULL DEFAULT '0' COMMENT 'Whether the Gigya session is a Remember Me session';
 
 The RaaS module can be found on the Administration section of Drupal 8.
 
+<img src="https://dev.gigyademo.com/images/github/Drupal/The%20RaaS%20module%20can%20be%20found.png">
 
+# Troubleshooting
 
-Troubleshooting
-General
-The server clock must be set to GMT+0, otherwise errors and unexpected behaviors may occur. We recommend using NTP daemon to ensure that the server time is accurate.
-Gigya screen-sets must entirely replace any login, registration, etc., screen provided by the CMS. The CMS registration, login and edit profile screens should not be rendered at all. Otherwise, the Gigya screen is placed inside the CMS screen and both will behave unexpectedly.
-After changing the value of the application key, you must re-enter the application secret.
-After installation or upgrade, ensure that you have cleared the cache, https://drupalize.me/tutorial/clear-drupals-cacheInformation published on non-SAP site.
+## General
+
+- The server clock must be set to GMT+0, otherwise errors and unexpected behaviors may occur. We recommend using NTP daemon to ensure that the server time is accurate.
+
+- Gigya screen-sets must entirely replace any login, registration, etc., screen provided by the CMS. The CMS registration, login and edit profile screens should not be rendered at all. Otherwise, the Gigya screen is placed inside the CMS screen and both will behave unexpectedly.
+
+- After changing the value of the application key, you must re-enter the application secret.
+
+- After installation or upgrade, ensure that you have cleared the cache, [https://drupalize.me/tutorial/clear-drupals-cache](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdrupalize.me%2Ftutorial%2Fclear-drupals-cache).
