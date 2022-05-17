@@ -453,90 +453,118 @@ If you have defined custom screen-sets in Gigya that use advanced parameters, i.
             $raas_login['lang'] = 'fr';
         }
 
-How to Use Hooks to Customize the Edit Profile Screen-Set
-The GConnector offers the following hook (see general note on hooks above) to configure settings for the Edit Profile screen-set:
+## How to Use Hooks to Customize the Edit Profile Screen-Set
 
-How to use Hooks for User Login Redirection
+The GConnector offers the following hook (see *general note on hooks* above) to configure settings for the Edit Profile screen-set.
+
+## How to use Hooks for User Login Redirection
+
 The GConnector offers the following hook to configure where the user is redirected after a successful login.
 
-Function Header	
-function my_module_gigya_post_login_redirect_alter(&$post_login_redirect)
-Parameters	
-$post_logout_redirect: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after login.
-Example	
-function my_module_gigya_post_login_redirect_alter(&$post_login_redirect) {
-   if (\Drupal::config('my_config.param'))
-       $post_login_redirect = 'https://my.site/node/1';
-}
-How to use Hooks for User Logout Redirection
+| To customize: | Do: |
+| ---- | ---- |
+| **Function Header** | <code>function my_module_gigya_post_login_redirect_alter(&$post_login_redirect)</code> |	
+| **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after login.|
+
+**Example**	
+          function my_module_gigya_post_login_redirect_alter(&$post_login_redirect) {
+           if (\Drupal::config('my_config.param'))
+               $post_login_redirect = 'https://my.site/node/1';
+        }
+
+## How to use Hooks for User Logout Redirection
+
 The GConnector offers the following hook to configure where the user is redirected after a successful logout.
 
-Function Header	
-function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect)
-Parameters	
-$post_logout_redirect: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after logout.
-Example	
-function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect) {
-   if (\Drupal::config('my_config.param'))
-       $post_logout_redirect = 'https://my.site/node/1';
-}
-Custom RaaS Screen-Sets
-You can configure Gigya's screen-sets for Magento in the Magento admin console, or by adding code.
+| To customize: | Do: |
+| ---- | ---- |
+| **Function Header** | <code>function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect)</code> |	
+| **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after logout. |
 
-Configuring Screens in the Drupal 8 Admin Console
-In the Drupal admin console, go to Gigya RaaS module configuration > Screen-Sets.
-Under Login/Registration Screen-set:
-Under Desktop screen-set ID, specify the name of the Gigya screen-set to use for login and registration.
-If you are using a different screen-set for mobile screens, specify that under Mobile Screen-set ID.
-Repeat for the screens you wish to use in the Profile Update screen-set.
-Repeat for any custom screen-sets you are using, e.g., Default-LiteRegistration.
-Select the Sync Data option if you want any data entered by the user synced to Magento when the form successfully completes. Synchronization is done in accordance with the configured field mapping schema.
-Click Save Configuration.
+**Example**	
+          function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect) {
+           if (\Drupal::config('my_config.param'))
+               $post_logout_redirect = 'https://my.site/node/1';
+        }
 
+## Custom RaaS Screen-Sets
 
-Configure Display of Configured Screen-Sets
-Navigate to Content -> Widgets -> Add Widget -> Continue -> Widget Options to configure the Display Widgets.
+You can configure Gigya's screen-sets for Drupal in the Drupal 8 admin console, or by adding code.
 
-You can select either Embed or Popup as the Display Type.
+## Configuring Screens in the Drupal 8 Admin Console
 
-For Popup, define the Link ID (the name of the DIV that will contain the link and then add a custom Link CSS Class, if necessary, as well as configure a Screen-Set collection name.
+1. In the Drupal admin console, go to **Gigya RaaS module configuration > Screen-Sets**.
 
+2. Under **Login/Registration Screen-set**:
 
+    a. Under **Desktop screen-set ID**, specify the name of the Gigya screen-set to use for login and registration.
 
-For Embed type, define the Container ID (Must be a DIV) that will contain the Screen-Set.
+    b. If you are using a different screen-set for mobile screens, specify that under **Mobile Screen-set ID**.
 
+3. Repeat for the screens you wish to use in the **Profile Update** screen-set.
 
+4. Repeat for any custom screen-sets you are using, e.g., for Default-LiteRegistration.
 
-Other Customization Options
-Disabling RaaS
-To disable RaaS without removing the Connector, you can edit the gigya.global YAML file to set enableRaaS to false.
+    a. Select the **Sync Data** option if you want any data entered by the user synced to Drupal 8 when the form successfully completes. Synchronization is done in accordance with the configured field mapping schema.
 
-Adding Global Parameters
-The gigya.global settings file includes the globalParameters setting, which allows you to control the global parameters with which any call to Gigya will be made.
+5. Click **Save Configuration**.
 
-For the list of available parameters, see Gigya's Global Conf Object documentation.
+<img src="https://dev.gigyademo.com/images/github/Drupal/Click%20Save%20Configuration.png">
 
-globalParameters: {enabledProviders: '*'}
-How to Use Hooks for Advanced Global Parameters Configuration
-The following hook (see general note on hooks above) is offered by the Connector for adjusting any Gigya global parameters that cannot be controlled by other options and hooks.
+## Configure Display of Configured Screen-Sets
 
-Function Header	
-function hook_gigya_global_parameters_alter(array &$gigya_global_parameters)
-Parameters	
-$gigya_global_parameters: Array of parameters governing global Gigya behavior in your site.
-Example	
+1. Navigate to **Content -> Widgets -> Add Widget -> Continue -> Widget Options** to configure the Display Widgets.
+
+2. You can select either **Embed** or **Popup** as the **Display Type**.
+
+- For **Popup**, define the **Link ID** (the name of the DIV that will contain the link) and then add a custom Link CSS Class, if necessary, as well as configure a Screen-Set collection name.
+
+<img src="https://dev.gigyademo.com/images/github/Drupal/For%20Popup,%20define%20the%20Link%20ID.png">
+
+- For **Embed** type, define the **Container ID** (must be a DIV) that will contain the Screen-Set.
+
+<img src="https://dev.gigyademo.com/images/github/Drupal/For%20Embed%20type,%20define%20the%20Container%20ID.png"
+
+## Other Customization Options
+
+## Disabling RaaS
+
+To disable RaaS without removing the Connector, you can edit the **gigya.global** YAML file to set **enableRaaS** to *false*.
+
+##  Adding Global Parameters
+
+The ##gigya.global## settings file includes the ##globalParameters## setting, which allows you to control the global parameters with which any call to Gigya will be made.
+
+For the list of available parameters, see Gigya's [Global Conf Object documentation](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415942c570b21014bbc5a10ce4041860.html?).
+
+        globalParameters: {enabledProviders: '*'}
+
+## How to Use Hooks for Advanced Global Parameters Configuration
+
+The following hook (see *general note on hooks* above) is offered by the Connector for adjusting any Gigya global parameters that cannot be controlled by other options and hooks.
+
+| To customize: | Do: |
+| ---- | ---- |
+| **Function Header** | <code>function hook_gigya_global_parameters_alter(array &$gigya_global_parameters)</code> |	
+| **Parameters** | **$gigya_global_parameters**: Array of parameters governing global Gigya behavior in your site. |
+
+**Example**
+	
 The following implementation of the hook adjusts the policy for dealing with blocked third-party cookies and changes the date format displayed by Gigya interface elements.
 
-For more information on these and other Gigya global parameters see the Global Conf Object documentation.
+For more information on these and other Gigya global parameters, see the [Global Conf Object documentation](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415942c570b21014bbc5a10ce4041860.html?).
 
-function myimplementation_gigya_global_parameters_alter(array &$gigya_global_parameters) {
-$gigya_global_parameters['dateFormat'] = '%d/%M/%yy';
-}
-UID-Based Sync
-When syncing identity data between Gigya and Drupal, the UID-based sync uses the emails stored in Gigya's loginID. Note that Drupal uses email as an identifier.
+        function myimplementation_gigya_global_parameters_alter(array &$gigya_global_parameters) {
+        $gigya_global_parameters['dateFormat'] = '%d/%M/%yy';
+        }
 
-Single Sign-On (SSO)
-The Drupal 8 GConnector supports Single Sign-On (SSO) between your Gigya-enabled sites. For more information about SSO, see Site Groups and Single Sign-On.
+# UID-Based Sync
+
+When syncing identity data between Gigya and Drupal, the [UID-based sync](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157d5d370b21014bbc5a10ce4041860.html?) uses the emails stored in Gigya's loginID. Note that Drupal uses email as an identifier.
+
+# Single Sign-On (SSO)
+
+The Drupal 8 GConnector supports Single Sign-On (SSO) between your Gigya-enabled sites. For more information about SSO, see [Site Groups and Single Sign-On](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171e65270b21014bbc5a10ce4041860.html?).
 
 When configuring an SSO segment, the session management of all sites in the segment should share the same definition:
 
