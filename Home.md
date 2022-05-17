@@ -439,19 +439,19 @@ The GConnector offers the following hook (see general note on hooks above) to co
 **Example**	
 If you have defined custom screen-sets in Gigya that use advanced parameters, i.e., a [customButtons](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414ee97270b21014bbc5a10ce4041860.html?) array, you can use the hook to point the Connector to the right Login screen-set by setting the additional parameters.
 
-`function myimplementation_gigya_raas_settings_alter(array &$raas_login, array &$raas_register) {
-    $customButtons = array(
-        'type' => 'saml',
-        'providerName' => 'Gateway Two',
-        'idpName' => 'testIdp-gig02',
-        'iconURL' => '//developers.gigya.com/download/attachments/15795144/IDP.png',
-        'logoURL' => '',
-        'lastLoginIconURL' => '//developers.gigya.com/download/attachments/15795144/IDP.png',
-        'position' => 4,
-    );
-    $raas_login['customButtons'] = $customButtons;
-    $raas_login['lang'] = 'fr';
-}`
+        function myimplementation_gigya_raas_settings_alter(array &$raas_login, array &$raas_register) {
+            $customButtons = array(
+                'type' => 'saml',
+                'providerName' => 'Gateway Two',
+                'idpName' => 'testIdp-gig02',
+                'iconURL' => '//developers.gigya.com/download/attachments/15795144/IDP.png',
+                'logoURL' => '',
+                'lastLoginIconURL' => '//developers.gigya.com/download/attachments/15795144/IDP.png',
+                'position' => 4,
+            );
+            $raas_login['customButtons'] = $customButtons;
+            $raas_login['lang'] = 'fr';
+        }
 
 How to Use Hooks to Customize the Edit Profile Screen-Set
 The GConnector offers the following hook (see general note on hooks above) to configure settings for the Edit Profile screen-set:
