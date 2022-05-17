@@ -605,33 +605,33 @@ This module supports user deletion. To enable user deletion, you must first [con
 
 ## 3. Handling Tagged Users
 
-The user deletion module adds a gigya_user_deletion module to Drupal's database. When a user is tagged for deletion, they will receive a value in the following fields: is_deleted and deleted_time (Unix timestamp), in the users_data table (user.data service).
+The user deletion module adds a gigya_user_deletion module to Drupal's database. When a user is tagged for deletion, they will receive a value in the following fields: **is_deleted** and **deleted_time** (Unix timestamp), in the users_data table (user.data service).
 
 You can then use custom code to handle these users.
 
-You can "undo" user tagging simply by deleting the values recorded for is_deleted and deleted_time.
+You can "undo" user tagging simply by deleting the values recorded for **is_deleted** and **deleted_time**.
 
-You can review the deletion logs under Reports > Recent log messages, with a gigya_user_deletion type.
+You can review the deletion logs under **Reports > Recent log messages**, with a **gigya_user_deletion** type.
 
-Logs
+# Logs
+
 Gigya Connector reports are written to the default logging service as set in the Drupal platform.
 
 The logs are available in two modes:
 
- 	Regular Mode	Debug Mode
-Errors in API calls to Gigya	
+|| Regular Mode | Debug Mode |
+| ---- | ---- |---- |
+| Errors in API calls to Gigya | Logged along with the native error message | Logged along with the native error message |	
+| Every call to Gigya API |  | Call ID + Gigya API method logged for every call|
+
+ 		
+ 
+  
+
+	
 
 
-Logged along with the native error message
 
-
-
-Logged along with the native error message
-
-Every call to Gigya API		
-
-
-Call ID + Gigya API method logged for every call
 
 To turn on Debug mode, edit the gigya.global YAML file to set the parameter gigyaDebugMode to true. To return to regular mode, set the parameter back to false.
 
