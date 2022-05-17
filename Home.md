@@ -431,17 +431,15 @@ Say you have a custom 'gender' field in Drupal that is Boolean and contains 'tru
 
 The GConnector offers the following hook (see general note on hooks above) to configure advanced settings for the Login and Registration Screen-Sets.
 
-Function Header	
-function hook_gigya_raas_settings_alter(array &$raas_login, array &$raas_register)
-Parameters	
-$raas_login: Array of parameters for displaying the Login screen-set.
-$raas_register: Array of parameters for displaying the Registration screen-set.
-See the accounts.showScreenSet API documentation for more details and the list of available parameters.
+| To customize: | Do: |
+| ---- | ---- |
+| **Function Header** | <code>function hook_gigya_raas_settings_alter(array &$raas_login, array &$raas_register)</code> |	
+| **Parameters** | **$raas_login**: Array of parameters for displaying the Login screen-set.<br /> **$raas_register**: Array of parameters for displaying the Registration screen-set.<br />See the [accounts.showScreenSet](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/413a5b7170b21014bbc5a10ce4041860.html?) API documentation for more details and the list of available parameters.
 
-Example	
-If you have defined custom screen-sets in Gigya that use advanced parameters, i.e., a customButtons array, you can use the hook to point the Connector to the right Login screen-set by setting the additional parameters.
+**Example**	
+If you have defined custom screen-sets in Gigya that use advanced parameters, i.e., a [customButtons](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414ee97270b21014bbc5a10ce4041860.html?) array, you can use the hook to point the Connector to the right Login screen-set by setting the additional parameters.
 
-function myimplementation_gigya_raas_settings_alter(array &$raas_login, array &$raas_register) {
+`function myimplementation_gigya_raas_settings_alter(array &$raas_login, array &$raas_register) {
     $customButtons = array(
         'type' => 'saml',
         'providerName' => 'Gateway Two',
@@ -453,7 +451,8 @@ If you have defined custom screen-sets in Gigya that use advanced parameters, i.
     );
     $raas_login['customButtons'] = $customButtons;
     $raas_login['lang'] = 'fr';
-}
+}`
+
 How to Use Hooks to Customize the Edit Profile Screen-Set
 The GConnector offers the following hook (see general note on hooks above) to configure settings for the Edit Profile screen-set:
 
