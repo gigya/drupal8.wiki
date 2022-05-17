@@ -339,7 +339,7 @@ You may change these parameters as follows:
 | Required?| Parameter Name |	Type | Options |
 | ---- | ---- | ---- | ---- | 
 | <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png">| language |	string 	| Set to a **language code** such as 'en' or 'es-mx' to choose a language for all Gigya elements. <br /> Set to **'Auto' (default)** to use the language that has been set in Drupal for the specific page. |
-| <img src="https://dev.gigyademo.com/images/github/Magento1/unselected%20circle.png"> | languageFallback	| string |	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used if the language set in Drupal for the specific page is not a language offered by Gigya.
+| <img src="https://dev.gigyademo.com/images/github/Magento1/unselected%20circle.png"> | languageFallback	| string |	If you have set language to 'Auto', use this parameter to specify the fallback language that will be used, if the language set in Drupal for the specific page is not a language offered by Gigya.
 
 For a list of interface languages supported by Gigya, see [Language Support](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4141d83470b21014bbc5a10ce4041860.html?).
 
@@ -411,9 +411,7 @@ The GConnector offers the following hook (see *general note on hooks* above) to 
 | To customize: | Do: |
 | ---- | ---- |
 | **Function Header** | <code>function hook_gigya_raas_map_data_alter(array &$gigya_data, User &$drupal_user, array &$field_map)</code> |	
-| **Parameters** | **$gigya_data**: An array of user data fields in Gigya. Use $gigya_data['fieldname'] to get the value of a specific field in Gigya.<br />
-**$field_map**: An array of user data fields in Drupal. To set these fields, assign values to $field_map['fieldname'].<br />
-**$drupal_user**: An object representing the Drupal user (see user in the Drupal API). You can also assign values to fields in this object. |
+| **Parameters** | **$gigya_data**: An array of user data fields in Gigya. Use $gigya_data['fieldname'] to get the value of a specific field in Gigya.<br /> **$field_map**: An array of user data fields in Drupal. To set these fields, assign values to $field_map['fieldname'].<br /> **$drupal_user**: An object representing the Drupal user (see user in the Drupal API). You can also assign values to fields in this object. |
 
  **Example** 
 
