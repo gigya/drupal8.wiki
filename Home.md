@@ -436,7 +436,8 @@ The GConnector offers the following hook (see general note on hooks above) to co
 | **Function Header** | <code>function hook_gigya_raas_settings_alter(array &$raas_login, array &$raas_register)</code> |	
 | **Parameters** | **$raas_login**: Array of parameters for displaying the Login screen-set.<br /> **$raas_register**: Array of parameters for displaying the Registration screen-set.<br />See the [accounts.showScreenSet](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/413a5b7170b21014bbc5a10ce4041860.html?) API documentation for more details and the list of available parameters.
 
-**Example**	
+**Example**
+	
 If you have defined custom screen-sets in Gigya that use advanced parameters, i.e., a [customButtons](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414ee97270b21014bbc5a10ce4041860.html?) array, you can use the hook to point the Connector to the right Login screen-set by setting the additional parameters.
 
         function myimplementation_gigya_raas_settings_alter(array &$raas_login, array &$raas_register) {
@@ -466,7 +467,8 @@ The GConnector offers the following hook to configure where the user is redirect
 | **Function Header** | <code>function my_module_gigya_post_login_redirect_alter(&$post_login_redirect)</code> |	
 | **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after login.|
 
-**Example**	
+**Example**
+	
           function my_module_gigya_post_login_redirect_alter(&$post_login_redirect) {
            if (\Drupal::config('my_config.param'))
                $post_login_redirect = 'https://my.site/node/1';
@@ -481,7 +483,8 @@ The GConnector offers the following hook to configure where the user is redirect
 | **Function Header** | <code>function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect)</code> |	
 | **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after logout. |
 
-**Example**	
+**Example**
+	
           function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect) {
            if (\Drupal::config('my_config.param'))
                $post_logout_redirect = 'https://my.site/node/1';
