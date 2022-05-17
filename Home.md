@@ -571,30 +571,40 @@ The Drupal 8 GConnector supports Single Sign-On (SSO) between your Gigya-enabled
 
 When configuring an SSO segment, the session management of all sites in the segment should share the same definition:
 
-Fixed: when all sites in the segment are set to fixed session management, the start of the session is counted from the first site to which the user logged in.
-Dynamic: when all sites in the segment are set to dynamic session management, the session is restarted with every call to the server. The best practice is to set the session duration to the same length for all sites that share an SSO segment.
-To enable single-logout for the group, see GConnector Single Logout In SSO Groups.
+- Fixed: when all sites in the segment are set to fixed session management, the start of the session is counted from the first site to which the user logged in.
+- Dynamic: when all sites in the segment are set to dynamic session management, the session is restarted with every call to the server. The best practice is to set the session duration to the same length for all sites that share an SSO segment.
 
-User Deletion
-This module supports user deletion. To enable user deletion, you must first configure an AWS bucket.
+To enable single-logout for the group, see [GConnector Single Logout In SSO Groups](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157e8c970b21014bbc5a10ce4041860.html?).
 
-1. Enable the User Deletion Module
-In the Drupal Admin console, go to Extend.
-In the Gigya section, make sure Gigya User Deletion is enabled:
+# User Deletion
 
+This module supports user deletion. To enable user deletion, you must first [configure an AWS bucket](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417d97b570b21014bbc5a10ce4041860.html?).
 
+## 1. Enable the User Deletion Module
 
-Expand the deletion module and click Configure.
-2. Configure the User Deletion Module
-Select the type of user deletion (tag as deleted, or full deletion from Drupal's database).
-Set the frequency (in minutes) for running the job.
-Add the email address(es) to which a notification should be sent upon successful or failed completion of the deletion job.
-Add the details of the Amazon S3 settings.
-Click Save configuration.
+1. In the Drupal Admin console, go to **Extend**.
+2. In the **Gigya** section, make sure **Gigya User Deletion** is enabled:
 
+<img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Gigya%20section,%20make%20sure.png">
 
+3. Expand the deletion module and click **Configure**.
 
-3. Handling Tagged Users
+## 2. Configure the User Deletion Module
+
+1. Select the type of user deletion (tag as deleted, or full deletion from Drupal's database).
+
+2. Set the frequency (in minutes) for running the job.
+
+3. Add the email address(es) to which a notification should be sent upon successful or failed completion of the deletion job.
+
+4. Add the details of the Amazon S3 settings.
+
+4. Click **Save configuration**.
+
+<img src="https://dev.gigyademo.com/images/github/Drupal/Click%20Save%20configuration%20-%202..png">
+
+## 3. Handling Tagged Users
+
 The user deletion module adds a gigya_user_deletion module to Drupal's database. When a user is tagged for deletion, they will receive a value in the following fields: is_deleted and deleted_time (Unix timestamp), in the users_data table (user.data service).
 
 You can then use custom code to handle these users.
