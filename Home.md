@@ -142,7 +142,7 @@ In this step, you will edit the **gigya.global** YAML configuration file to ente
 
     e. The Gigya **Data Center** with which your site is associated. For instructions, see [Finding Your Data Center](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41573b6370b21014bbc5a10ce4041860.html?). **Note:** If your Data Center is not US, EU, or AU, select 'Other' and enter the Data Center's URL, e.g. "ru1.gigya.com".
 
-4. Select the *Save Configuration* button.
+4. Select the **Save Configuration** button.
 
 ## **8. Implement RaaS Screen-Sets**
 
@@ -165,12 +165,12 @@ The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets throu
 
 The available blocks are:
 
-a. **Gigya RaaS Links**: This block displays Gigya RaaS links that can be clicked by the site user to open any of the RaaS screen-sets in a pop-up window.
-    When the site user is not logged in, the block displays **Login** and **Registration** links. Clicking a link opens the **Login** or **Registration** screen-set, respectively, in a pop-up window.
+1. **Gigya RaaS Links**: This block displays Gigya RaaS links that can be clicked by the site user to open any of the RaaS screen-sets in a pop-up window.
+    a. When the site user is not logged in, the block displays **Login** and **Registration** links. Clicking a link opens the **Login** or **Registration** screen-set, respectively, in a pop-up window.
 
     > <img src="https://dev.gigyademo.com/images/github/wordpress/%5bgigya-raas-login%5d.png">
 
-    When the site user is logged in, the block displays a Profile link. Clicking this link pops up the Edit Profile screen-set.
+    b. When the site user is logged in, the block displays a Profile link. Clicking this link pops up the Edit Profile screen-set.
 
     > <img src="https://dev.gigyademo.com/images/github/wordpress/%5bgigya-raas-profile%5d.png">
 
