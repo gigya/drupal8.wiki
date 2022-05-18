@@ -81,31 +81,30 @@ Required | Key | Description |
 | ---- | ---- | ---- |
  <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **cmsName** | The name of the field in Drupal. This should be identical to the **Machine name** of the field listed under Drupal **Configuration > Manage fields**. This name usually starts with 'field'. <img src="https://dev.gigyademo.com/images/github/Drupal/The%20name%20of%20the%20field%20in%20Drupal.png">
  <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **cmsType** | The type of the Drupal field. Accepted values are integer, string, date or boolean.
- <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **gigyaName** | Field in Gigya DS in the following format: **ds**.<type>.<fieldname> , where ds is fixed, and the type (table) and field name should be specified (case sensitive).<br /> 
+ <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **gigyaName** | Field in Gigya DS in the following format: **ds**.<type>.<fieldname> , where ds is fixed, and the type (table) and field name should be specified (case sensitive).<br />
 **Note**: If the field was assigned a suffix in the Gigya DS, according to the [field type](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?) (e.g., _i to denote an integer field), you should also add the suffix to the **gigyaName** field mapping. |
  <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **gigyaType** | The type of the [Gigya field](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?).
  <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **custom** | An array in which to specify the Data Store **oid** parameter.
 
-<!--EndFragment-->
-</body>
-</html>Required	Key	Description
-	cmsName	The name of the field in Drupal. This should be identical to the Machine name of the field listed under Drupal Configuration > Manage fields. This name usually starts with 'field'.
+> **Note**:
+>
+> After changing a configuration, we recommend you clear the browser cache to ensure changes go into effect. In Drupal, you can clear the cache by opening **Configuration > Performance** and selecting **Clear the cache**.
 
+# Calling and Transforming DS Data
 
-	cmsType	The type of the Drupal field. Accepted values are integer, string, date or boolean.
-	gigyaName	
-Field in Gigya DS in the following format: ds.<type>.<fieldname> , where ds is fixed, and the type (table) and field name should be specified (case sensitive).
+You can manually fetch data from the Data Store. You can also listen to specified events using a hook, and transform DS data as needed.
 
-Note
-If the field was assigned a suffix in the Gigya DS, according to the [field type](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?) (e.g., _i to denote an integer field), you should also add the suffix to the gigyaName field mapping.
+You can [download our sample "Gigya Client" module](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fdrupal_gigya_client%2Fblob%2Fmaster%2Fd7%2Fgigya_client.module)Information published on non-SAP site, and install according to [Drupal's documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fnode%2F1897420). For example, **gigya_client_fetch_ds_data_only** is a demo function that demonstrates how to fetch data from Gigya's Data Store; and the **gigya_client_gigya_ds_data_alter** hook maps the data of the "abc" array to the "d" field (e.g. when converting 3 fields that denote day, month and year, to one date field).
 
-	gigyaType	The type of the [Gigya field](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?).
-	custom	An array in which to specify the Data Store oid parameter.
+> **Tip**
+>
+> Review the code and use the module as a reference for your own hook implementations.
 
+# Available Actions 
 
-
-
-
-
+Name | Parameters | Description
+-- | -- | --
+gigya_client_fetch_ds_data_only |   | Function that fetches DS data for the current UID.
+gigya_client_gigya_ds_data_alter | **$ds_data** | Hook that enables changing the DS data array.
 
 
