@@ -29,7 +29,7 @@ See [Setting Up Your Gigya Account for RaaS].
 ## **2. Download Gigya Connector**
 
 > **Note:**
-
+>
 > **Download the GConnector for Drupal 8 from here: [Gigya Developer Downloads](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fdrupal8%2Freleases). Click on the latest version for Drupal 8, and retrieve it from GitHub.**
 >
 > **If you are upgrading from a previous version (2.7 or below), [read this important information](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4151354c70b21014bbc5a10ce4041860.html?).**
