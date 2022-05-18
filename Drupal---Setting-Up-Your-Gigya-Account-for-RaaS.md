@@ -7,13 +7,13 @@ Before you can use Gigya RaaS, you have to set up the following in your Gigya ac
 
     b. Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier (for more information on this setting see [Policies](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/bb804592c4c9474d81d5f83dff35c464.html?)).
 
-c. Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
+    c. Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
 
-> **Note**
-> 
-> If your site was created before Feb 2015, [upgrade your screen-sets in the Gigya console](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
+    > **Note**
+    > 
+    > If your site was created before Feb 2015, [upgrade your screen-sets in the Gigya console](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
 
-<img src="https://dev.gigyademo.com/images/github/Drupal/Set%20Link%20Accounts%20Support%20to%20All%20identities.jpg">
+    <img src="https://dev.gigyademo.com/images/github/Drupal/Set%20Link%20Accounts%20Support%20to%20All%20identities.jpg">
 
 3. **Select the Enable retrieving email addresses permission in the** [Permissions](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DSettings.Permissions) in the console: This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
 
