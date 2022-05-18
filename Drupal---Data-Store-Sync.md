@@ -79,11 +79,12 @@ For each mapping (each object in the array), the following parameters apply:
 
 Required | Key | Description
 -- | -- | --
-  | cmsName | The name of the field in Drupal. This should be identical to the Machine name of the field listed under Drupal Configuration > Manage fields. This name usually starts with 'field'.
-  | cmsType | The type of the Drupal field. Accepted values are integer, string, date or boolean.
-  | gigyaName | Field in Gigya DS in the following format: ds.<type>.<fieldname> , where ds is fixed, and the type (table) and field name should be specified (case sensitive).NoteIf the field was assigned a suffix in the Gigya DS, according to the field type (e.g., _i to denote an integer field), you should also add the suffix to the gigyaName field mapping.
-  | gigyaType | The type of the Gigya field.
-  | custom | An array in which to specify the Data Store oid parameter.
+ <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **cmsName** | The name of the field in Drupal. This should be identical to the **Machine name** of the field listed under Drupal **Configuration > Manage fields**. This name usually starts with 'field'. <img src="https://dev.gigyademo.com/images/github/Drupal/The%20name%20of%20the%20field%20in%20Drupal.png">
+ <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **cmsType** | The type of the Drupal field. Accepted values are integer, string, date or boolean.
+ <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **gigyaName** | Field in Gigya DS in the following format: **ds**.<type>.<fieldname> , where ds is fixed, and the type (table) and field name should be specified (case sensitive).<br /> 
+> **Note**: If the field was assigned a suffix in the Gigya DS, according to the [field type](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?) (e.g., _i to denote an integer field), you should also add the suffix to the **gigyaName** field mapping.
+ <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **gigyaType** | The type of the [Gigya field](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?).
+ <img src="https://dev.gigyademo.com/images/github/Magento1/selected%20circle.png"> | **custom** | An array in which to specify the Data Store **oid** parameter.
 
 <!--EndFragment-->
 </body>
@@ -100,60 +101,6 @@ If the field was assigned a suffix in the Gigya DS, according to the [field type
 
 	gigyaType	The type of the [Gigya field](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415039d070b21014bbc5a10ce4041860.html?).
 	custom	An array in which to specify the Data Store oid parameter.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
