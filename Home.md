@@ -241,9 +241,9 @@ There are two main ways to customize the GConnector:
 
 ## (I) Editing the gigya.global YAML Configuration File
 
-The Connector is installed with some default settings, contained in **gigya.global.yml** (]view file[)(https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdevelopers.gigya.com%2Fdisplay%2FGD%2FDrupal%23popup1).
+The Connector is installed with some default settings, contained in **gigya.global.yml** ([view file](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdevelopers.gigya.com%2Fdisplay%2FGD%2FDrupal%23popup1)).
 
->        **Sample Code**
+>       **Sample Code**
 >       **gigya.global.yml - default settings**
 >
 >        gigya:
