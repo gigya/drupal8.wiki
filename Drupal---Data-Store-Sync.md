@@ -8,7 +8,7 @@ The DS Sync module pulls user data from Gigya's Data Store and maps it into the 
 
 To implement DC sync, follow these steps:
 
-1.Update Drupal | img src="https://dev.gigyademo.com/images/github/Magento2/arrow%20in%20diagram.png" | 2.Enable Gigya DS | img src="https://dev.gigyademo.com/images/github/Magento2/arrow%20in%20diagram.png"  | 3.Configure DS Settings
+1.Update Drupal | <img src="https://dev.gigyademo.com/images/github/Magento2/arrow%20in%20diagram.png"> | 2.Enable Gigya DS | <img src="https://dev.gigyademo.com/images/github/Magento2/arrow%20in%20diagram.png"> | 3.Configure DS Settings |
 ---- | ---- | ---- | --- | ---- | 
 
 
