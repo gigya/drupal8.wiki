@@ -3,6 +3,7 @@ Before you can use Gigya RaaS, you have to set up the following in your Gigya ac
 1. **Make sure that RaaS is enabled for your site**: RaaS is a premium package that requires separate activation. If it is not part of your site package please contact your Gigya Customer Engagement Executive.
 
 2. **Set Email to be the Primary User Identifier**: Email is the required user identifier for a Drupal site by default. To configure your Gigya account appropriately:
+
     a. Log into the Gigya Admin Console, go to the **Settings** page for your site, select **Registration-as-a-Service** and select **Policies** or [click here](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DUserManagement360.Policy).
 
     b. Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier (for more information on this setting see [Policies](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/bb804592c4c9474d81d5f83dff35c464.html?)).
