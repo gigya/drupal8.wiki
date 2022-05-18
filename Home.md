@@ -86,9 +86,11 @@ This command returns an encryption key. Save the key to a file in the server tha
 
 > **Note:**
 >
-> **- For security reasons, the a.key file should not be located in the public (www) directory.**
-> **- Supported encryption is AES 256.**
-> **- If you change settings that are related to the encryption key, such as the folder path, or re-generate the key, you may need to re-enter your application key and secret in the configuration settings.**
+> - For security reasons, the a.key file should not be located in the public (www) directory.
+>
+> - Supported encryption is AES 256.
+>
+> - If you change settings that are related to the encryption key, such as the folder path, or re-generate the key, you may need to re-enter your application key and secret in the configuration settings.
 
 ## **5. Enable the GConnector**
 
