@@ -107,16 +107,16 @@ Enable the GConnector using the UI or by running
 In this step, you will edit the **gigya.global** YAML configuration file to enter the path to the encryption key. As in any change to the YAML file, you will have to export the file, make the change, and then import it back into Drupal.
 
 1. Export the configuration file:
-    1. In the Administration console, go to **Configuration > Development > Configuration Synchronization > Export > Single Item**.
-    2. In the **Configuration Name** dropdown list, select **gigya.global**.
+    a. In the Administration console, go to **Configuration > Development > Configuration Synchronization > Export > Single Item**.
+    b. In the **Configuration Name** dropdown list, select **gigya.global**.
 2. In the textbox that displays the contents of gigya.global, set the **keyPath** parameter to a path to a file that contains an encryption key, e.g. '/a.key'.
 3. Copy the new configuration.
 4. To import the new configuration back into Drupal:
-    1. Go to **Configuration > Development > Configuration Synchronization > Import > Single Item**.
-    2. In the **Configuration Type** dropdown list, select **Simple Configuration**.
-    3. In the **Configuration Name** box, enter 'gigya.global'.
-    4. Paste the configuration you copied.
-    5. Select the **Import** button.
+    a. Go to **Configuration > Development > Configuration Synchronization > Import > Single Item**.
+    b. In the **Configuration Type** dropdown list, select **Simple Configuration**.
+    c. In the **Configuration Name** box, enter 'gigya.global'.
+    d. Paste the configuration you copied.
+    e. Select the **Import** button.
 
 > **Note:**
 >
