@@ -420,11 +420,11 @@ The GConnector offers the following hook (see *general note on hooks* above) to 
 Say you have a custom 'gender' field in Drupal that is Boolean and contains 'true' for male users and 'false' for female users. You want to map the Gigya gender field to it, but the Gigya field contains 'm' for male, 'f' for female, or 'u' for unspecified. You can use the following code in the hook to map the values correctly: 
 
         function myimplementation_gigya_raas_map_data_alter(array &$gigya_data, User &$drupal_user, array &$field_map) {
-        if ($gigya_data['profile.gender']=='m') {
-        $field_map['gender'] = true;
-        } elseif ($gigya_data['profile.gender']=='f') {
-        $field_map['gender'] = false;
-        }
+          if ($gigya_data['profile.gender']=='m') {
+            $field_map['gender'] = true;
+          } elseif ($gigya_data['profile.gender']=='f') {
+            $field_map['gender'] = false;
+          }
         }
 
 ## Advanced Screen-Set Customization
