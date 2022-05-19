@@ -307,7 +307,7 @@ Before configuring session management, you should read about [Managing Session E
 >
 > To enable single-logout for a site group, see [GConnector Single Logout In SSO Groups](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157e8c970b21014bbc5a10ce4041860.html?).
 
-> <img src="https://dev.gigyademo.com/images/github/Drupal/To%20enable%20single-logout%20for%20a%20site%20group.png">
+<img src="https://dev.gigyademo.com/images/github/Drupal/To%20enable%20single-logout%20for%20a%20site%20group.png">
 
 Select between a fixed session (lasts as long as the specified session duration) and a dynamic session (lasts as long as the specified duration, but is extended with each server-side call).
 
