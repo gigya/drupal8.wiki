@@ -5,7 +5,7 @@ This page outlines the changes in new releases of the Gigya Drupal 8/9 GConnecto
 - Update - Added support for Application Keys using RSA Private keys.
 
 ## Previous Versions
-- For the list of previous versions, with details on fixes and updates, and with downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
+- For the list of previous versions, with fixes and updates of each version, and with downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
 
 # Historic Versions
 The below are historic versions, for which no downloadable assets currently exist. 
