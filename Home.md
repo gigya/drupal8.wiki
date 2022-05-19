@@ -522,13 +522,13 @@ You can configure Gigya's screen-sets for Drupal in the Drupal 8 admin console, 
 
 2. You can select either **Embed** or **Popup** as the **Display Type**.
 
-- For **Popup**, define the **Link ID** (the name of the DIV that will contain the link) and then add a custom Link CSS Class, if necessary, as well as configure a Screen-Set collection name.
+    - For **Popup**, define the **Link ID** (the name of the DIV that will contain the link) and then add a custom Link CSS Class, if necessary, as well as configure a Screen-Set collection name.
 
-<img src="https://dev.gigyademo.com/images/github/Drupal/For%20Popup,%20define%20the%20Link%20ID.png">
+    <img src="https://dev.gigyademo.com/images/github/Drupal/For%20Popup,%20define%20the%20Link%20ID.png">
 
-- For **Embed** type, define the **Container ID** (must be a DIV) that will contain the Screen-Set.
+    - For **Embed** type, define the **Container ID** (must be a DIV) that will contain the Screen-Set.
 
-<img src="https://dev.gigyademo.com/images/github/Drupal/For%20Embed%20type,%20define%20the%20Container%20ID.png"
+    <img src="https://dev.gigyademo.com/images/github/Drupal/For%20Embed%20type,%20define%20the%20Container%20ID.png">
 
 ## Other Customization Options
 
