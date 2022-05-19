@@ -1,4 +1,5 @@
 # Description
+This page outlines the changes in the releases of the Gigya Drupal GConnector.
 
 # Latest Version
 - For the latest version, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
