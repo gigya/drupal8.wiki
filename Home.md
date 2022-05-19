@@ -347,7 +347,7 @@ For a list of interface languages supported by Gigya, see [Language Support](htt
 
 ## How to Use Hooks for Advanced Language Settings
 
-The Gigya Connector offers the following hook (see general note on hooks above) to customize the language settings further:
+The Gigya Connector offers the following hook (see *general note on hooks* above) to customize the language settings further:
 
 | To customize: | Do: |
 | ---- | ---- |
@@ -431,7 +431,7 @@ Say you have a custom 'gender' field in Drupal that is Boolean and contains 'tru
 
 ## How to Use Hooks to Customize the Login and Registration Screen-Set Parameters
 
-The GConnector offers the following hook (see general note on hooks above) to configure advanced settings for the Login and Registration Screen-Sets.
+The GConnector offers the following hook (see *general note on hooks* above) to configure advanced settings for the Login and Registration Screen-Sets.
 
 | To customize: | Do: |
 | ---- | ---- |
@@ -538,7 +538,7 @@ To disable RaaS without removing the Connector, you can edit the **gigya.global*
 
 ##  Adding Global Parameters
 
-The ##gigya.global## settings file includes the ##globalParameters## setting, which allows you to control the global parameters with which any call to Gigya will be made.
+The **gigya.global** settings file includes the **globalParameters** setting, which allows you to control the global parameters with which any call to Gigya will be made.
 
 For the list of available parameters, see Gigya's [Global Conf Object documentation](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415942c570b21014bbc5a10ce4041860.html?).
 
