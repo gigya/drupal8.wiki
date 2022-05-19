@@ -4,7 +4,7 @@ This page outlines the changes in new releases of the Gigya Drupal 8/9 GConnecto
 # Version 8.x-3.0 - July 21, 2020 (**Latest**)
 - Update - Added support for Application Keys using RSA Private keys.
 
-## Previous Versions
+# Previous Versions
 - For the list of previous versions, with fixes and updates of each version, and with downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
 
 # Historic Versions
