@@ -309,21 +309,20 @@ Before configuring session management, you should read about [Managing Session E
 
 <img src="https://dev.gigyademo.com/images/github/Drupal/To%20enable%20single-logout%20for%20a%20site%20group.png">
 
-Select between a fixed session (lasts as long as the specified session duration) and a dynamic session (lasts as long as the specified duration, but is extended with each server-side call).
+1. Select between a fixed session (lasts as long as the specified session duration) and a dynamic session (lasts as long as the specified duration, but is extended with each server-side call). For a multi-site setting, we recommend a dynamic session expiration.
 
-1. Choose between **Gigya fixed session** or **Gigya dynamic session**. For a multi-site setting, we recommend a dynamic session expiration.
-    a. Under **Session duration**, do one of the following:
+2. Under **Session duration**, do one of the following:
     - Specify the length of the fixed or dynamic session. This **must not** be less than 61 seconds.
     - Enter "0" if you want to the session to end when the browser closes (session is neither fixed nor dynamic).
     - Enter "-2" if you want the session to last forever (session is neither fixed nor dynamic).
 
-2. In **Drupal's default.settings.php** file, define for the session cookie lifetime, a value that corresponds to the one you entered under **Session duration**: the same session duration (in seconds), or 0 for a session that ends when the browser closes. If you want to the session to be valid "forever" (-2 in Gigya's setting), enter the highest valid duration. 
+3. In **Drupal's default.settings.php** file, define a value for the session cookie lifetime. This value should correspond to the one you entered under **Session duration**: the same session duration (in seconds), or 0 for a session that ends when the browser closes. If you want to the session to be valid "forever" (-2 in Gigya's setting), enter the highest valid duration. 
     
      For example:
 
         ini_set( 'session.cookie_lifetime' , 2000000);
 
-If you are using the Remember Me field of a screen-set and the rememberSessionExpiration property of your site's Policies, this value is synced to the Drupal session.
+If you are using the **Remember Me** field of a screen-set and the rememberSessionExpiration property of your site's Policies, this value is synced to the Drupal session.
 
 When defining the session length inside Drupal, it needs to be equal to or longer than the session length you configured inside the GConnector.
 
