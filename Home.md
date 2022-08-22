@@ -24,7 +24,7 @@ To install the GConnector for Drupal 8, complete the following steps:
 
 ## **1. Set Up Your Gigya Account for RaaS**
 
-See [Setting Up Your Gigya Account for RaaS]().
+See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wiki/Drupal---Setting-Up-Your-Gigya-Account-for-RaaS).
 
 ## **2. Download Gigya Connector**
 
