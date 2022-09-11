@@ -156,9 +156,9 @@ The available blocks are:
 
     <img src="https://dev.gigyademo.com/images/github/Drupal/Gigya%20RaaS%20Profile.jpg">
 
-##(Optional) Create Your Encryption Key and Configure the Encryption Key Path ##
+##(Optional) Create Your Encryption Key and Configure the Encryption Key Path##
 
-Gigya provides you with an encryption key (for details, see above()). It is recommended that you use that key. If you do, you can ignore this section. However if, for whatever reasons, you prefer to create your own encryption key, see the details below.  
+Gigya provides you with an encryption key (for details, see [Store Encryption Key](#Store-Encryption-Key). It is recommended that you use that key. If you do, you can ignore the rest of this section. However, if for whatever reasons you prefer to create your own encryption key, see the details below.  
 
 In this step, you create the encryption key file, which will be referenced when configuring the key path.
 
