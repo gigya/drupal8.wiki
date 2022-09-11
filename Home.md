@@ -36,7 +36,7 @@ See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wi
 
 Place the Gigya Connector in the modules directory in your Drupal site.
 
-## 3.Install Gigya Connector
+## 3. Install Gigya Connector
 
 **Option 1: Install via Composer**
 
@@ -75,7 +75,7 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
 
 > **Note:**
 >
-> **Optionally, you can create your own encryption key instead of using the provided key. You can do this on your own, or you can use the script provided by Gigya. For details, see [Create Your Encryption Key](#https://github.com/gigya/drupal8/wiki#optional-create-your-encryption-key-and-configure-the-encryption-key-path).** 
+> **Optionally, you can create your own encryption key instead of using the provided key. You can do this on your own, or you can use the script provided by Gigya. For details, see [Create Your Encryption Key](#https://github.com/gigya/drupal8/#optional-create-your-encryption-key-and-configure-the-encryption-key-path).** 
 
 
 ## **5. Enable the GConnector**
