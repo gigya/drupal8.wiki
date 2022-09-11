@@ -66,31 +66,17 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 >
 > **For more information, see [Drupal documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fdocs%2Fupdating-drupal%2Fupdating-drupal-core-via-composer).**
 
-## **4. Create Encryption Key**
+## **4. Store Encryption Key**
 
-In this step, you create the encryption key file, which will be referenced when configuring the key path.
+In order to store Gigya credentials securely, the Gigya keys must be two-way-encrypted. A random encryption key is provided when the module is unable to read an existing one. This key must be written to a file: 
 
-Go to **/gigya/cli/** and run the following command:
-
-        php encryption.php -gen abc > <PATH>/a.key
-
-This command creates an **a.key** file, which includes the encryption key, saved in the path you specified.
-
-In some cases the file may not be created. This may happen if you lack relevant permissions to create a folder or write a new file to the server. In this case, you can receive the encryption key, copy it and manually create the file:
-
-In **/gigya/cli/**, run the following command:
-
-        php encryption.php -gen
-
-This command returns an encryption key. Save the key to a file in the server that contains only this key, and name the file **a.key**.
+1. In the **General **tab, copy the provided encryption key.  
+2. Place the key in the settings.php file as “gigya_encription_key”.  
 
 > **Note:**
 >
-> - For security reasons, the a.key file should not be located in the public (www) directory.
->
-> - Supported encryption is AES 256.
->
-> - If you change settings that are related to the encryption key, such as the folder path, or re-generate the key, you may need to re-enter your application key and secret in the configuration settings.
+> **Optionally, you can create your own encryption key instead of using the provided key. You can do this on your own, or you can use the script provided by Gigya. For details, see [Create Your Encryption Key](#Create-Your-Encryption-Key).** 
+
 
 ## **5. Enable the GConnector**
 
@@ -102,27 +88,7 @@ Enable the GConnector using the UI or by running
 >
 > **The Connector cannot be disabled, but you can uninstall it using **drush pm-uninstall gigya**.**
 
-## **6. Configure Encryption Key Path**
-
-In this step, you will edit the **gigya.global** YAML configuration file to enter the path to the encryption key. As in any change to the YAML file, you will have to export the file, make the change, and then import it back into Drupal.
-
-1. Export the configuration file:
-    1. In the Administration console, go to **Configuration > Development > Configuration Synchronization > Export > Single Item**.
-    2. In the **Configuration Name** dropdown list, select **gigya.global**.
-2. In the textbox that displays the contents of gigya.global, set the **keyPath** parameter to a path to a file that contains an encryption key, e.g. '/a.key'.
-3. Copy the new configuration.
-4. To import the new configuration back into Drupal:
-    1. Go to **Configuration > Development > Configuration Synchronization > Import > Single Item**.
-    2. In the **Configuration Type** dropdown list, select **Simple Configuration**.
-    3. In the **Configuration Name** box, enter 'gigya.global'.
-    4. Paste the configuration you copied.
-    5. Select the **Import** button.
-
-> **Note:**
->
-> **If the file set in **keyPath** exists and is readable, it will be used for encryption. Otherwise, the Connector will produce an error message.**
-
-## **7. Enter Gigya Credentials**
+## **6. Enter Gigya Credentials**
 
 1. In the Drupal Admin console, go to **Extend.**
 
@@ -144,7 +110,7 @@ In this step, you will edit the **gigya.global** YAML configuration file to ente
 
 4. Select the **Save Configuration** button.
 
-## **8. Implement RaaS Screen-Sets**
+## **7. Implement RaaS Screen-Sets**
 
 The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets through blocks.
 
@@ -189,6 +155,52 @@ The available blocks are:
 4. **Gigya RaaS Profile**: Embeds the Edit Profile screen-set in the page.
 
     <img src="https://dev.gigyademo.com/images/github/Drupal/Gigya%20RaaS%20Profile.jpg">
+
+##(Optional) Create Your Encryption Key and Configure the Encryption Key Path ##
+
+Gigya provides you with an encryption key (for details, see above()). It is recommended that you use that key. If you do, you can ignore this section. However if, for whatever reasons, you prefer to create your own encryption key, see the details below.  
+
+In this step, you create the encryption key file, which will be referenced when configuring the key path.
+
+Go to **/gigya/cli/** and run the following command:
+
+        php encryption.php -gen abc > <PATH>/a.key
+
+This command creates an **a.key** file, which includes the encryption key, saved in the path you specified.
+
+In some cases the file may not be created. This may happen if you lack relevant permissions to create a folder or write a new file to the server. In this case, you can receive the encryption key, copy it and manually create the file:
+
+In **/gigya/cli/**, run the following command:
+
+        php encryption.php -gen
+
+This command returns an encryption key. Save the key to a file in the server that contains only this key, and name the file **a.key**.
+
+> **Note:**
+>
+> - For security reasons, the a.key file should not be located in the public (www) directory.
+>
+> - Supported encryption is AES 256.
+>
+> - If you change settings that are related to the encryption key, such as the folder path, or re-generate the key, you may need to re-enter your application key and secret in the configuration settings.
+
+Once done, you need to edit the **gigya.global** YAML configuration file to enter the path to the encryption key. As in any change to the YAML file, you will have to export the file, make the change, and then import it back into Drupal.
+
+1. Export the configuration file:
+    1. In the Administration console, go to **Configuration > Development > Configuration Synchronization > Export > Single Item**.
+    2. In the **Configuration Name** dropdown list, select **gigya.global**.
+2. In the textbox that displays the contents of gigya.global, set the **keyPath** parameter to a path to a file that contains an encryption key, e.g. '/a.key'.
+3. Copy the new configuration.
+4. To import the new configuration back into Drupal:
+    1. Go to **Configuration > Development > Configuration Synchronization > Import > Single Item**.
+    2. In the **Configuration Type** dropdown list, select **Simple Configuration**.
+    3. In the **Configuration Name** box, enter 'gigya.global'.
+    4. Paste the configuration you copied.
+    5. Select the **Import** button.
+
+> **Note:**
+>
+> **If the file set in **keyPath** exists and is readable, it will be used for encryption. Otherwise, the Connector will produce an error message.**
 
 # Managing Roles and Permissions
 
