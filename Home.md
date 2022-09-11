@@ -70,7 +70,7 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 
 In order to store Gigya credentials securely, the Gigya keys must be two-way-encrypted. A random encryption key is provided when the module is unable to read an existing one. This key must be written to a file: 
 
-1. In the **General **tab, copy the provided encryption key.  
+1. In the **General** tab, copy the provided encryption key.  
 2. Place the key in the settings.php file as “gigya_encription_key”.  
 
 > **Note:**
