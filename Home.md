@@ -88,7 +88,7 @@ Enable the GConnector using the UI or by running
 
 > **Note:**
 >
-> **The Connector cannot be disabled, but you can uninstall it using **drush pm-uninstall gigya**.**
+> **The Connector cannot be disabled, but you can uninstall through the UI or it using **drush pm-uninstall gigya**.**
 
 ## **6. Enter Gigya Credentials**
 
