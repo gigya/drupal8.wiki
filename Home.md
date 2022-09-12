@@ -73,6 +73,8 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
 1. In the **General** tab, copy the provided encryption key.  
 2. Place the key in the settings.php file as “gigya_encription_key”.  
 
+ > <img src="https://dev.gigyademo.com/images/github/Drupal/Store%20Encryption%20Key.png">
+
 > **Note:**
 >
 > **Optionally, you can create your own encryption key instead of using the provided key. You can do this on your own, or you can use the script provided by Gigya. For details, see [Create Your Encryption Key](#https://github.com/gigya/drupal8/#optional-create-your-encryption-key-and-configure-the-encryption-key-path).** 
