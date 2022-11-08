@@ -41,10 +41,9 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 **Option 1: Install via Composer**
 
 1.         composer update
-2.         composer config repositories.gigyadrupal git https://github.com/gigya/drupal8.git
-3. Install Gigya with dependencies:
+2. Install Gigya with dependencies:
 
-        composer require gigya/drupal
+        composer require gigya/gigya-drupal
 
 **Option 2: Manual Install**
 
