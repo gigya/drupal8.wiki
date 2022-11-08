@@ -43,7 +43,7 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 1.         composer update
 2. Install Gigya with dependencies:
 
-        composer require gigya/gigya-drupal
+        composer require gigya/gigya-drupal:dev-master
 
 **Option 2: Manual Install**
 
