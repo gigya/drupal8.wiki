@@ -54,7 +54,7 @@ See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wi
 > **Tip:**
 >
 > **For more information, see [Drupal documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fdocs%2Fupdating-drupal%2Fupdating-drupal-core-via-composer).**
-
+>
 > **For the list of Drupal releases, see [Releases](https://github.com/gigya/drupal8/releases).**
 
 ## **3. Store Encryption Key**
