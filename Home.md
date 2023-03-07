@@ -26,17 +26,7 @@ To install the GConnector for Drupal 8, complete the following steps:
 
 See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wiki/Drupal---Setting-Up-Your-Gigya-Account-for-RaaS).
 
-## **2. Download Gigya Connector**
-
-> **Note:**
->
-> **Download the GConnector for Drupal 8 from here: [Gigya Developer Downloads](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fdrupal8%2Freleases). Click on the latest version for Drupal 8, and retrieve it from GitHub.**
->
-> **If you are upgrading from a previous version (2.7 or below), [read this important information](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4151354c70b21014bbc5a10ce4041860.html?).**
-
-Place the Gigya Connector in the modules directory in your Drupal site.
-
-## 3. Install Gigya Connector
+## 2. Install Gigya Connector
 
 **Option 1: Install via Composer**
 
@@ -64,8 +54,9 @@ Place the Gigya Connector in the modules directory in your Drupal site.
 > **Tip:**
 >
 > **For more information, see [Drupal documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fdocs%2Fupdating-drupal%2Fupdating-drupal-core-via-composer).**
+> **For the list of Drupal releases, see [Releases](https://github.com/gigya/drupal8/releases).**
 
-## **4. Store Encryption Key**
+## **3. Store Encryption Key**
 
 In order to store Gigya credentials securely, the Gigya keys must be two-way-encrypted. A random encryption key is provided when the module is unable to read an existing one. This key must be written to a file: 
 
@@ -79,7 +70,7 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
 > **Optionally, you can create your own encryption key instead of using the provided key. You can do this on your own, or you can use the script provided by Gigya. For details, see [Create Your Encryption Key](#https://github.com/gigya/drupal8/#optional-create-your-encryption-key-and-configure-the-encryption-key-path).** 
 
 
-## **5. Enable the GConnector**
+## **4. Enable the GConnector**
 
 Enable the GConnector using the UI or by running
 
@@ -89,7 +80,7 @@ Enable the GConnector using the UI or by running
 >
 > **The Connector cannot be disabled, but you can uninstall through the UI or it using **drush pm-uninstall gigya**.**
 
-## **6. Enter Gigya Credentials**
+## **5. Enter Gigya Credentials**
 
 1. In the Drupal Admin console, go to **Extend.**
 
@@ -111,7 +102,7 @@ Enable the GConnector using the UI or by running
 
 4. Select the **Save Configuration** button.
 
-## **7. Implement RaaS Screen-Sets**
+## **6. Implement RaaS Screen-Sets**
 
 The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets through blocks.
 
