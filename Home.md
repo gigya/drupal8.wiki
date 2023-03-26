@@ -580,7 +580,7 @@ If the email format is changed while the site is active, only new users will rec
 
 **To implement OTP mobile login flow**:
 
-1. Navigate to **Configuration -> Web services -> Gigya RaaS session settings** and select the **Creating dummy email while using no email login**.
+1. Navigate to **Configuration -> Web services -> Gigya RaaS session settings** and select the **Creating dummy email while using no email login** checkbox.
 
 2. In the **Dummy Email Format** box, specify the desired format for the dummy email, as per the instructions above.
 
