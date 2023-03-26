@@ -568,6 +568,22 @@ For more information on these and other Gigya global parameters, see the [Global
         $gigya_global_parameters['dateFormat'] = '%d/%M/%yy';
         }
 
+## How to Implement OTP Mobile Login Flow
+
+An email is required to log into Drupal, even if the user already has a working mobile login. For end-users who do not have an email registered at Gigya, you can configure a unique dummy email here. 
+
+A dummy email is used only if the user does not exist in the system. For users who already exist in the system, their true email is used. Once the end user enters their true email, that email overrides the dummy email.
+
+The unique dummy email can contain one or more of the following variables: ${UID}, ${firstName}, ${lastName}, ${nickName}, ${phoneNumber}. For example: $(UID)-gigya@my-site.com. When no variables are used (e.g., if a hard-coded format is chosen), the dummy email is not unique per user, and this might create issues in the future.
+
+If the email format is changed while the site is active, only new users will receive the new format. 
+
+To implement OTP mobile login flow:
+
+1. Navigate to **Configuration -> Web services -> Gigya RaaS session settings** and select the **Creating dummy email while using no email login**.
+
+2. In the **Dummy Email Format** box, specify the desired format for the dummy email, as per the instructions above.
+
 # UID-Based Sync
 
 When syncing identity data between Gigya and Drupal, the [UID-based sync](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157d5d370b21014bbc5a10ce4041860.html?) uses the emails stored in Gigya's loginID. Note that Drupal uses email as an identifier.
