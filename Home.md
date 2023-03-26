@@ -576,7 +576,7 @@ A dummy email is used only if the user does not exist in the system. For users w
 
 The unique dummy email can contain one or more of the following variables: **`${UID}`, `${firstName}`, `${lastName}`, `${nickName}`, `${phoneNumber}`**. For example: **`$(UID)-gigya@my-site.com`**. When no variables are used (e.g., if a hard-coded format is chosen), the dummy email is not unique per user, and this might create issues in the future.
 
-If the email format is changed while the site is active, only new users will receive the new format. 
+If the email format is changed while the site is active, **only new users** will receive the new format. 
 
 **To implement OTP mobile login flow**:
 
