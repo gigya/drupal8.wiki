@@ -574,11 +574,11 @@ An email is required to log into Drupal, even if the user already has a working 
 
 A dummy email is used only if the user does not exist in the system. For users who already exist in the system, their true email is used. Once the end user enters their true email, that email overrides the dummy email.
 
-The unique dummy email can contain one or more of the following variables: ${UID}, ${firstName}, ${lastName}, ${nickName}, ${phoneNumber}. For example: $(UID)-gigya@my-site.com. When no variables are used (e.g., if a hard-coded format is chosen), the dummy email is not unique per user, and this might create issues in the future.
+The unique dummy email can contain one or more of the following variables: **${UID}, ${firstName}, ${lastName}, ${nickName}, ${phoneNumber}**. For example: **$(UID)-gigya@my-site.com**. When no variables are used (e.g., if a hard-coded format is chosen), the dummy email is not unique per user, and this might create issues in the future.
 
 If the email format is changed while the site is active, only new users will receive the new format. 
 
-To implement OTP mobile login flow:
+**To implement OTP mobile login flow**:
 
 1. Navigate to **Configuration -> Web services -> Gigya RaaS session settings** and select the **Creating dummy email while using no email login**.
 
