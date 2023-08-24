@@ -122,8 +122,6 @@ The Gigya Connector enables you to implement RaaS screen-sets through menus or t
    * #gigya-login 
    * #gigya-register 
    * #gigya-editProfile 
-
-   # > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
     
    Modify the other properties on the screen as necessary, then click Save. 
 
@@ -132,7 +130,6 @@ The Gigya Connector enables you to implement RaaS screen-sets through menus or t
 1. In the Drupal Admin, go to **Structure > Block Layout**.
 
 2. Choose the desired region in the page in which you want the Gigya interface element to be displayed, and select the **Place Block** button next to that region.
-    > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
     
 3. In the Place Block window, type "gigya" to filter the blocks.
 
