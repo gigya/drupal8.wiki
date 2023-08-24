@@ -123,7 +123,7 @@ The Gigya Connector enables you to implement RaaS screen-sets through menus or t
    * #gigya-register 
    * #gigya-editProfile 
 
-    > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
+   [comment]: > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
     
    Modify the other properties on the screen as necessary, then click Save. 
 
