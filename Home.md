@@ -109,14 +109,32 @@ Enable the GConnector using the UI or by running
 
 ## **6. Implement RaaS Screen-Sets**
 
-The Gigya Connector for Drupal 8 enables you to implement RaaS screen-sets through blocks.
+The Gigya Connector enables you to implement RaaS screen-sets through menus or through blocks.
+
+**Implementing RaaS Screen-sets through Menus:**
+
+1. In the Drupal Admin, go to **Structure > Menus**.
+
+2. Go to User accounts menu, click **Edit menu**.  
+   In the page that opens, click **Add link**.   
+   In the page that opens, specify the desired title in the **Menu link title** field.  
+   In the **Link** field, enter the screen-set you want to implement, which can be one of the following: 
+   * #gigya-login 
+   * #gigya-register 
+   * #gigya-editProfile 
+
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
+    
+   Modify the other properties on the screen as necessary, then click Save. 
+
+**Implementing RaaS screen-sets through blocks: **
 
 1. In the Drupal Admin, go to **Structure > Block Layout**.
 
 2. Choose the desired region in the page in which you want the Gigya interface element to be displayed, and select the **Place Block** button next to that region.
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
     
 3. In the Place Block window, type "gigya" to filter the blocks.
-    > <img src="https://dev.gigyademo.com/images/github/Drupal/In%20the%20Place%20Block%20window,%20type.jpg">
 
 4. Choose the desired Gigya block and select the **Place Block** button next to it.
 
