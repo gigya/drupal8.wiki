@@ -122,8 +122,10 @@ The Gigya Connector enables you to implement RaaS screen-sets through menus or t
    * #gigya-login 
    * #gigya-register 
    * #gigya-editProfile 
-    
-   Modify the other properties on the screen as necessary, then click Save. 
+   
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/Drupal%20Edit%20Menu%20Link.png">
+ 
+   Modify the other properties on the screen as necessary, then click **Save**. 
 
 **Implementing RaaS screen-sets through blocks: **
 
@@ -132,6 +134,8 @@ The Gigya Connector enables you to implement RaaS screen-sets through menus or t
 2. Choose the desired region in the page in which you want the Gigya interface element to be displayed, and select the **Place Block** button next to that region.
     
 3. In the Place Block window, type "gigya" to filter the blocks.
+
+   > <img src="https://dev.gigyademo.com/images/github/Drupal/Drupal%20Block%20Layout.png">
 
 4. Choose the desired Gigya block and select the **Place Block** button next to it.
 
