@@ -111,7 +111,7 @@ Enable the GConnector using the UI or by running
 
 The Gigya Connector enables you to implement RaaS screen-sets through menus or through blocks.
 
-**Implementing RaaS Screen-sets through Menus:**
+**Implementing RaaS screen-sets through menus:**
 
 1. In the Drupal Admin, go to **Structure > Menus**.
 
