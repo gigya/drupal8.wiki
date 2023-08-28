@@ -127,7 +127,7 @@ The Gigya Connector enables you to implement RaaS screen-sets through menus or t
  
    Modify the other properties on the screen as necessary, then click **Save**. 
 
-**Implementing RaaS screen-sets through blocks: **
+**Implementing RaaS screen-sets through blocks:**
 
 1. In the Drupal Admin, go to **Structure > Block Layout**.
 
