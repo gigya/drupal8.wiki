@@ -701,4 +701,5 @@ The RaaS module can be found on the Administration section of Drupal 8.
 # Uninstalling the GConnector
 
 The Connector cannot be disabled, but you can uninstall through the UI or by using
+        
         drush pm-uninstall gigya
