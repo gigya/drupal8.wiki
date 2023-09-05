@@ -72,7 +72,7 @@ Enable the GConnector by installing the modules Gigya and Gigya RaaS through the
 In order to store Gigya credentials securely, the Gigya keys must be two-way-encrypted. A random encryption key is provided when the module is unable to read an existing one. This key must be written to a file: 
 
 1. In the **General** tab, copy the provided encryption key.  
-2. Place the key in the settings.php file as “gigya_encription_key”.  
+2. Place the key in the settings.php file as “gigya_encryption_key”.  
 
  > <img src="https://dev.gigyademo.com/images/github/Drupal/Store%20Encryption%20Key.png">
 
@@ -92,7 +92,7 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
     a. The **Gigya API Key** for your site, as it is displayed in the Gigya admin console in the Dashboard screen (see screenshot):
     > <img src="https://dev.gigyademo.com/images/github/Drupal/The%20Gigya%20API%20Key%20for%20your%20site.jpg">
 
-    b. **Gigya Application Key**: A Gigya Application Key is a key that you create specifically for your Drupal implementation.
+    b. **Gigya Application Key**: A key that Gigya generates when a new application is created.
   
     c. **Gigya Authentication Mode**: The method to which the GConnector will validate and sign all requests. This can be set to use either the secret assigned to the application/user key, or the Private RSA Async key. For additional information, see [Signing Requests to SAP Customer Data Cloud](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171989070b21014bbc5a10ce4041860.html?).
 
