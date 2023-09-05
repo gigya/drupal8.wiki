@@ -61,7 +61,13 @@ See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wi
 >
 > **For the list of Drupal releases, see [Releases](https://github.com/gigya/drupal8/releases).**
 
-## **3. Store Encryption Key**
+## **3. Enable the GConnector**
+
+Enable the GConnector by installing the modules Gigya and Gigya RaaS through the Drupal UI under Extend. Both are required to use Gigya with Drupal. Alternatively, enable the GConnector by running
+
+        drush en gigya gigya_raas
+
+## **4. Store Encryption Key**
 
 In order to store Gigya credentials securely, the Gigya keys must be two-way-encrypted. A random encryption key is provided when the module is unable to read an existing one. This key must be written to a file: 
 
@@ -73,17 +79,6 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
 > **Note:**
 >
 > **Optionally, you can create your own encryption key instead of using the provided key. You can do this on your own, or you can use the script provided by Gigya. For details, see [Create Your Encryption Key](#https://github.com/gigya/drupal8/#optional-create-your-encryption-key-and-configure-the-encryption-key-path).** 
-
-
-## **4. Enable the GConnector**
-
-Enable the GConnector using the UI or by running
-
-        drush en gigya gigya_raas
-
-> **Note:**
->
-> **The Connector cannot be disabled, but you can uninstall through the UI or it using **drush pm-uninstall gigya**.**
 
 ## **5. Enter Gigya Credentials**
 
@@ -702,3 +697,8 @@ The RaaS module can be found on the Administration section of Drupal 8.
 - After changing the value of the application key, you must re-enter the application secret.
 
 - After installation or upgrade, ensure that you have cleared the cache, [https://drupalize.me/tutorial/clear-drupals-cache](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdrupalize.me%2Ftutorial%2Fclear-drupals-cache).
+
+**Uninstalling the GConnector**
+
+The Connector cannot be disabled, but you can uninstall through the UI or by using
+        drush pm-uninstall gigya
