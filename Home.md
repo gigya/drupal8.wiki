@@ -698,7 +698,7 @@ The RaaS module can be found on the Administration section of Drupal 8.
 
 - After installation or upgrade, ensure that you have cleared the cache, [https://drupalize.me/tutorial/clear-drupals-cache](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdrupalize.me%2Ftutorial%2Fclear-drupals-cache).
 
-**Uninstalling the GConnector**
+# Uninstalling the GConnector
 
 The Connector cannot be disabled, but you can uninstall through the UI or by using
         drush pm-uninstall gigya
