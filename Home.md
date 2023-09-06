@@ -682,7 +682,7 @@ You can add these new columns in one of two ways, either automatically with a ne
         ADD COLUMN `expiration` int(11) NOT NULL DEFAULT '0' COMMENT 'Gigya session expiration',
         ADD COLUMN `is_remember_me` int(11) NOT NULL DEFAULT '0' COMMENT 'Whether the Gigya session is a Remember Me session';
 
-The RaaS module can be found on the Administration section of Drupal 8.
+The RaaS module can be found on the Drupal Administration section.
 
 <img src="https://dev.gigyademo.com/images/github/Drupal/The%20RaaS%20module%20can%20be%20found.png">
 
