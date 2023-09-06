@@ -24,7 +24,7 @@ This version of the Gigya Connector is compatible with:
 
 # Installation and Basic Implementation
 
-To install the GConnector for Drupal 8, complete the following steps:
+To install the GConnector for Drupal, complete the following steps:
 
 ## **1. Set Up Your Gigya Account for RaaS**
 
@@ -517,11 +517,11 @@ The GConnector offers the following hook to configure where the user is redirect
 
 ## Custom RaaS Screen-Sets
 
-You can configure Gigya's screen-sets for Drupal in the Drupal 8 admin console, or by adding code.
+You can configure Gigya's screen-sets for Drupal in the Drupal Admin console, or by adding code.
 
-## Configuring Screens in the Drupal 8 Admin Console
+## Configuring Screens in the Admin Console
 
-1. In the Drupal admin console, go to **Gigya RaaS module configuration > Screen-Sets**.
+1. In the Drupal Admin console, go to **Gigya RaaS module configuration > Screen-Sets**.
 
 2. Under **Login/Registration Screen-set**:
 
@@ -533,7 +533,7 @@ You can configure Gigya's screen-sets for Drupal in the Drupal 8 admin console, 
 
 4. Repeat for any custom screen-sets you are using, e.g., for Default-LiteRegistration.
 
-    a. Select the **Sync Data** option if you want any data entered by the user synced to Drupal 8 when the form successfully completes. Synchronization is done in accordance with the configured field mapping schema.
+    a. Select the **Sync Data** option if you want any data entered by the user synced to Drupal when the form successfully completes. Synchronization is done in accordance with the configured field mapping schema.
 
 5. Click **Save Configuration**.
 
@@ -608,7 +608,7 @@ When syncing identity data between Gigya and Drupal, the [UID-based sync](https:
 
 # Single Sign-On (SSO)
 
-The Drupal 8 GConnector supports Single Sign-On (SSO) between your Gigya-enabled sites. For more information about SSO, see [Site Groups and Single Sign-On](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171e65270b21014bbc5a10ce4041860.html?).
+The GConnector supports Single Sign-On (SSO) between your Gigya-enabled sites. For more information about SSO, see [Site Groups and Single Sign-On](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171e65270b21014bbc5a10ce4041860.html?).
 
 When configuring an SSO segment, the session management of all sites in the segment should share the same definition:
 
@@ -671,7 +671,7 @@ In addition you may use Gigya's various [Debugging Tools](https://help.sap.com/d
 
 # Upgrading to GConnector Versions 2.8 and Above
 
-If you are upgrading from any version of GConnector 2.7 or below to 2.8 or higher, you must manually add 2 (two) columns to your Drupal 8 database. These columns are as follows:
+If you are upgrading from any version of GConnector 2.7 or below to 2.8 or higher, you must manually add 2 (two) columns to your Drupal database. These columns are as follows:
 
 - expiration (int(11))
 - is_remember_me (int(11))
