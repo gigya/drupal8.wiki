@@ -90,7 +90,7 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
 
 3. Enter the following details:
     a. The **Gigya API Key** for your site, as it is displayed in the Gigya admin console in the Dashboard screen (see screenshot):
-    > <img src="https://dev.gigyademo.com/images/github/Drupal/The%20Gigya%20API%20Key%20for%20your%20site.jpg">
+    > <img src="https://dev.gigyademo.com/images/github/Drupal/[Wordpress global settings.png](https://dev.gigyademo.com/images/github/Drupal/Wordpress%20global%20settings.png)">
 
     b. **Gigya Application Key**: A key that Gigya generates when a new application is created.
   
