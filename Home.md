@@ -37,7 +37,7 @@ See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wi
 1.      composer update
 2. Install Gigya with dependencies:
 
-        composer require gigya/gigya-drupal:dev-master
+        composer require gigya/gigya-drupal
 
 **Option 2: Manual Install**
 
