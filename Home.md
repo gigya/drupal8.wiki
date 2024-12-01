@@ -12,13 +12,13 @@ The [GConnector](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe1134
 
 This version of the Gigya Connector is compatible with:
 
-**- Drupal versions 9.x – 11.0
+**- Drupal versions 9.x – 11.0**
 
 **- PHP versions 8.0.x–8.2.x**
 
 > **Note:**
 >
->**Drupal 8 is not supported. However, Drupal 8 is still listed as a valid version in the module, and will be removed in a future version.
+>**Drupal 8 is not supported. However, Drupal 8 is still listed as a valid version in the module, and will be removed in a future version.**
 
 > **Note: For the Drupal 7 GConnector, see [Drupal 7](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150f86c70b21014bbc5a10ce4041860.html?).**
 
