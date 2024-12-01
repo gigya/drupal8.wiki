@@ -12,7 +12,7 @@ The [GConnector](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe1134
 
 This version of the Gigya Connector is compatible with:
 
-**- Drupal versions 9.x – 10.3.1
+**- Drupal versions 9.x – 11.0
 
 > **Note:**
 >
