@@ -92,6 +92,8 @@ In order to store Gigya credentials securely, the Gigya keys must be two-way-enc
     b. **Gigya Application Key**: A key that Gigya generates when a new application is created.
   
     c. **Gigya Authentication Mode**: The method to which the GConnector will validate and sign all requests. This can be set to use either the secret assigned to the application/user key, or the Private RSA Async key. For additional information, see [Signing Requests to SAP Customer Data Cloud](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171989070b21014bbc5a10ce4041860.html?).
+Modification added in version (v1.9.1), when Gigya Authentication Mode is set to User/Secret the request to Gigya will no longer add the include 
+"id_token" in the request payload, which will force Gigya to not return the "id_token" in the response.
 
     d. **Gigya Application Secret**: The Gigya Application Secret or Private RSA Async Key, depending upon which you defined in the previous option. Using this set of credentials helps to protect your Gigya data. See [instructions for creating an Application Key and Application Secret](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414d94b670b21014bbc5a10ce4041860.html?).
 
