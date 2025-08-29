@@ -3,6 +3,8 @@ This page outlines the changes in the releases of the Gigya Drupal GConnector.
 
 # Latest Version
 - For the latest version, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
+## Version 1.9.1 - August 29, 2025
+When the Gigya Authentication Mode is configured to User/Secret, the request to Gigya will exclude the include 'id_token' parameter from the payload. As a result, Gigya will not return the 'id_token'.
 
 # Previous Versions
 - For the list of previous versions, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
