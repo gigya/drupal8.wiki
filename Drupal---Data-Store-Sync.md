@@ -12,7 +12,7 @@ To implement DC sync, follow these steps:
 ---- | ---- | ---- | --- | ---- | 
 
 # 1. Update Drupal
-Open [https://www.drupal.org/project/gigya](https://www.drupal.org/project/gigya)Information published on non-SAP site, download the most recent release for Drupal version 8 (v. 8.x.-1.5.01 and up), and install it.
+Open [https://www.drupal.org/project/gigya](https://www.drupal.org/project/gigya) and download the most recent release for Drupal version 8 (v. 8.x.-1.5.01 and up), and install it.
 
 # 2. Enable Gigya DS
 In Drupal, in the modules configuration section, check the checkbox for **Gigya - Customer Identity Management - DS**.
@@ -93,7 +93,7 @@ Required | Key | Description |
 
 You can manually fetch data from the Data Store. You can also listen to specified events using a hook, and transform DS data as needed.
 
-You can [download our sample "Gigya Client" module](https://github.com/gigya/drupal_gigya_client/blob/master/d7/gigya_client.module)Information published on non-SAP site, and install according to [Drupal's documentation](https://www.drupal.org/node/1897420). For example, **gigya_client_fetch_ds_data_only** is a demo function that demonstrates how to fetch data from Gigya's Data Store; and the **gigya_client_gigya_ds_data_alter** hook maps the data of the "abc" array to the "d" field (e.g. when converting 3 fields that denote day, month and year, to one date field).
+You can [download our sample "Gigya Client" module](https://github.com/gigya/drupal_gigya_client/blob/master/d7/gigya_client.module) and install according to [Drupal's documentation](https://www.drupal.org/node/1897420). For example, **gigya_client_fetch_ds_data_only** is a demo function that demonstrates how to fetch data from Gigya's Data Store; and the **gigya_client_gigya_ds_data_alter** hook maps the data of the "abc" array to the "d" field (e.g. when converting 3 fields that denote day, month and year, to one date field).
 
 > **Tip**
 >
