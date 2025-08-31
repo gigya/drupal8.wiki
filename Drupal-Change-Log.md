@@ -1,16 +1,18 @@
 # Description
-This page outlines the changes in the releases of the Gigya Drupal GConnector.
+This page outlines the changes in the legacy releases of the Gigya Drupal GConnector. For the change log of all recent releases, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page of this repository.
 
 # Latest Version
-- For the latest version, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
+- For the latest available version, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
 ## Version 1.9.1 - August 29, 2025
 When the Gigya Authentication Mode is configured to User/Secret, the request to Gigya will exclude the include 'id_token' parameter from the payload. As a result, Gigya will not return the 'id_token'.
 
-# Previous Versions
-- For the list of previous versions, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
+# Previous Open Source Versions
+- For the list of previous versions available on Github, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
 
 # Historic Versions
-The below are historic versions, for which no downloadable assets currently exist. 
+The below are historic versions, prior to the GConnector being released as Open Source, for which downloadable assets no longer exist. They are listed here for reference only. For all newer releases of versions 8.x-2.0 and above, see the releases page of this Github repo [here](https://github.com/gigya/drupal8/releases?page=1). 
+
+
 ## Version 8.x-1.7 - May 14, 2017
 - The Drupal 8 GConnector now supports syncing data with Gigya's Data Store. For more information, see [Drupal 8 - Data Store Sync](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41510b5870b21014bbc5a10ce4041860.html?).
 ## Version 8.x-1.5 - April 18, 2017
