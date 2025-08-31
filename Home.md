@@ -54,7 +54,7 @@ See [Setting Up Your Gigya Account for RaaS](https://github.com/gigya/drupal8/wi
 
 > **Tip:**
 >
-> **For more information, see [Drupal documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fdocs%2Fupdating-drupal%2Fupdating-drupal-core-via-composer).**
+> **For more information, see [Drupal documentation](https://www.drupal.org/docs/updating-drupal/updating-drupal-core-via-composer).**
 >
 > **For the list of Drupal releases, see [Releases](https://github.com/gigya/drupal8/releases).**
 
@@ -263,7 +263,7 @@ There are two main ways to customize the GConnector:
 
 ## (I) Editing the gigya.global YAML Configuration File
 
-The Connector is installed with some default settings, contained in **gigya.global.yml** ([view file](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdevelopers.gigya.com%2Fdisplay%2FGD%2FDrupal%23popup1)).
+The Connector is installed with some default settings, contained in **gigya.global.yml**.
 
 >       **Sample Code**
 >       **gigya.global.yml - default settings**
@@ -293,7 +293,7 @@ The GConnector also offers a set of **hook functions** to enable more advanced c
 
 Every Gigya API call that is invoked by the GConnector passes through the hooks before being sent to Gigya's servers. To interact with or extend the Gigya module, simply implement corresponding hooks in your own module code. For each hook, the prefix 'hook' in the name of the function is a placeholder for the name of your module. For example, if you want to implement "hook_gigya_raas_map_data_alter" (see details of this hook) to customize field mapping, and your module is called "mymodule", create a function called "mymodule_gigya_raas_map_data_alter".
 
-For more information on hooks, see the [Drupal hooks documentation](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fwww.drupal.org%2Fnode%2F292).
+For more information on hooks, see the [Drupal hooks documentation](https://www.drupal.org/node/292).
 
 See the table below for the list of available hooks. They are all included in the file **gigya.api.php** in the root directory of the Connector.
 
@@ -469,9 +469,9 @@ If you have defined custom screen-sets in Gigya that use advanced parameters, i.
                 'type' => 'saml',
                 'providerName' => 'Gateway Two',
                 'idpName' => 'testIdp-gig02',
-                'iconURL' => '//developers.gigya.com/download/attachments/15795144/IDP.png',
+                'iconURL' => 'https://gigyademo.com/images/OIDC_45.png',
                 'logoURL' => '',
-                'lastLoginIconURL' => '//developers.gigya.com/download/attachments/15795144/IDP.png',
+                'lastLoginIconURL' => 'https://gigyademo.com/images/OIDC_LastLogin_45.png',
                 'position' => 4,
             );
             $raas_login['customButtons'] = $customButtons;
@@ -489,13 +489,13 @@ The GConnector offers the following hook to configure where the user is redirect
 | To customize: | Do: |
 | ---- | ---- |
 | **Function Header** | <code>function my_module_gigya_post_login_redirect_alter(&$post_login_redirect)</code> |	
-| **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after login.|
+| **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://example.com/node/1') that you want to redirect the user after login.|
 
 **Example**
 	
           function my_module_gigya_post_login_redirect_alter(&$post_login_redirect) {
            if (\Drupal::config('my_config.param'))
-               $post_login_redirect = 'https://my.site/node/1';
+               $post_login_redirect = 'https://example.com/node/1';
         }
 
 ## How to use Hooks for User Logout Redirection
@@ -505,13 +505,13 @@ The GConnector offers the following hook to configure where the user is redirect
 | To customize: | Do: |
 | ---- | ---- |
 | **Function Header** | <code>function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect)</code> |	
-| **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://my.site/node/1') that you want to redirect the user after logout. |
+| **Parameters** | **$post_logout_redirect**: A URI string which includes the FQDN (i.e., 'https://example.com/node/1') that you want to redirect the user after logout. |
 
 **Example**
 	
           function my_module_gigya_post_logout_redirect_alter(&$post_logout_redirect) {
            if (\Drupal::config('my_config.param'))
-               $post_logout_redirect = 'https://my.site/node/1';
+               $post_logout_redirect = 'https://example.com/node/1';
         }
 
 ## Custom RaaS Screen-Sets
@@ -695,7 +695,7 @@ The RaaS module can be found on the Drupal Administration section.
 
 - After changing the value of the application key, you must re-enter the application secret.
 
-- After installation or upgrade, ensure that you have cleared the cache, [https://drupalize.me/tutorial/clear-drupals-cache](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fdrupalize.me%2Ftutorial%2Fclear-drupals-cache).
+- After installation or upgrade, ensure that you have cleared the cache, [https://drupalize.me/tutorial/clear-drupals-cache](https://drupalize.me/tutorial/clear-drupals-cache).
 
 # Uninstalling the GConnector
 
