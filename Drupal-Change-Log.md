@@ -1,5 +1,7 @@
 # Description
-This page outlines the changes in the legacy releases of the Gigya Drupal GConnector. For the change log of all recent releases, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page of this repository.
+This page outlines the changes in the legacy releases of the Gigya Drupal GConnector.  
+
+**For the change log of all recent releases, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page of this repository.**
 
 # Latest Version
 - For the latest available version, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/drupal8/releases?page=1) page. 
